@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Much Does It Cost to Make a VR Game? Honest Math</title>
+<meta name="description" content="What really drives VR game cost: scope, team, engine, store fees, headset testing and frame rate, with BLS wage math and questions to ask any studio.">
+<link rel="canonical" href="https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/">
+<meta name="theme-color" content="#070b1a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Virtual Reality Adventure">
+<meta property="og:title" content="How Much Does It Cost to Make a VR Game? An Honest Breakdown">
+<meta property="og:description" content="Scope, team, engine, store fees, testing and frame rate: what drives VR game cost, with transparent wage math from public data.">
+<meta property="og:url" content="https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/">
+<meta property="og:image" content="https://virtualrealityadventure.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D97J259274"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D97J259274',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://virtualrealityadventure.com/#org","name":"madwackd.ai studio","alternateName":"madwackd.ai studio VR gaming division","url":"https://virtualrealityadventure.com/","logo":"https://virtualrealityadventure.com/assets/logo-512.png","founder":{"@id":"https://virtualrealityadventure.com/#zach"},"sameAs":["https://www.madwackd.ai/"]},
+ {"@type":"Person","@id":"https://virtualrealityadventure.com/#zach","name":"Zach Wennstedt","jobTitle":"Founder and game designer","url":"https://virtualrealityadventure.com/mission/#team","worksFor":{"@id":"https://virtualrealityadventure.com/#org"}},
+ {"@type":"BlogPosting","@id":"https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/#post","headline":"How Much Does It Cost to Make a VR Game? An Honest Breakdown","description":"What really drives VR game cost: scope, team, engine, store fees, headset testing and frame rate, with BLS wage math and questions to ask any studio.","image":"https://virtualrealityadventure.com/assets/og.jpg","author":{"@id":"https://virtualrealityadventure.com/#zach"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"},"datePublished":"2026-11-22","dateModified":"2026-11-22","mainEntityOfPage":"https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/","inLanguage":"en"},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://virtualrealityadventure.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://virtualrealityadventure.com/blog/"},{"@type":"ListItem","position":3,"name":"VR game cost","item":"https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/"}]},
+ {"@type":"FAQPage","@id":"https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/#faq","mainEntity":[
+  {"@type":"Question","name":"Is there a typical price for a VR game?","acceptedAnswer":{"@type":"Answer","text":"No honest single number exists. Cost is mostly people multiplied by time, and the time depends on scope, platform, art style and how much testing and polish you need. Use public wage data to sanity-check any quote you get, and ask the studio to show how they built it."}},
+  {"@type":"Question","name":"Is a WebXR browser game cheaper to build than a Quest app?","acceptedAnswer":{"@type":"Answer","text":"It often costs less to ship, because there is no store review and one build runs on headsets, phones and computers. It isn't automatically cheaper to make, though. Browsers have tighter performance limits, so you still pay for optimization and real headset testing."}},
+  {"@type":"Question","name":"Do Unity or Unreal charge a fee to make a VR game?","acceptedAnswer":{"@type":"Answer","text":"Unity Personal is free under $200,000 in revenue and funding, and Unity Pro is listed at $2,310 per seat per year above that. Unreal Engine is free to start, with a 5% royalty on gross revenue above the first $1 million per product. Check both official pages before you budget, since terms change."}},
+  {"@type":"Question","name":"How much does the Meta Horizon Store take from each sale?","acceptedAnswer":{"@type":"Answer","text":"Meta's developer documentation says the platform fee is 30% unless otherwise agreed. Meta deducts that fee and any sales tax it collects, then pays the balance to the developer at the end of the monthly payment cycle."}},
+  {"@type":"Question","name":"What frame rate does a Quest game need?","acceptedAnswer":{"@type":"Answer","text":"For Meta Horizon Store apps, Meta's performance check says interactive apps must use a refresh rate of 72, 80, 90, 96, 100 or 120 Hz and keep a rendering rate of at least 60 frames per second. Hitting that on standalone hardware is real work and belongs in the budget."}},
+  {"@type":"Question","name":"Can I start with a small prototype instead of a full game?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it's usually the smartest first spend. A short prototype tests whether the core interaction feels good in a headset before you pay for content, polish and store submission. It also gives you something concrete to show partners or stakeholders."}},
+  {"@type":"Question","name":"What should I have ready before I contact a VR studio?","acceptedAnswer":{"@type":"Answer","text":"Bring the goal, the audience, where players will find it, which headsets matter, a rough session length, your deadline and the budget range you can commit. A clear brief lets a studio scope honestly instead of guessing, and it makes quotes from different studios comparable."}}
+ ]}
+]}
+</script>
+</head>
+<body class="page-inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#ff5fc8"/></linearGradient></defs><ellipse cx="32" cy="24" rx="24" ry="8" fill="url(#lg)"/><path d="M10 25 L32 58 L54 25 Z" fill="#3b2f6e"/><path d="M20 25 L32 46 L44 25Z" fill="#5a4aa0"/></svg><span>Virtual Reality Adventure</span></a>
+  <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/" aria-current="page">Blog</a><a href="/hire/">Hire us</a></nav>
+</div></header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">VR game cost</li></ol></nav>
+<main id="main" class="article">
+  <p class="eyebrow">Building VR games</p>
+  <h1>How Much Does It Cost to Make a VR Game? An Honest Breakdown</h1>
+  <div class="meta"><span>By <a href="/mission/#team">Zach Wennstedt</a></span><span>Published <time datetime="2026-11-22">Nov 22, 2026</time></span><span>Updated <time datetime="2026-11-22">Nov 22, 2026</time></span><span>16 min read</span></div>
+  <div class="summary"><p><strong>Short answer:</strong> There's no honest one-size price. A VR game's cost is mostly people times months, shaped by scope, platform, art, performance work and headset testing. Using public U.S. wage data, a two-person, one-month prototype is about $19,800 in median wages alone, and bigger scopes scale from there. Treat any figure as a check, not a quote.</p></div>
+
+  <p>If you've searched for a price on VR game development, you've probably found two kinds of answers: vague ranges with no source, or a sales page that won't say anything until you book a call. Neither helps you plan. This guide does something different. It walks through what actually moves the cost of a VR game, then builds sample estimates from public wage data with the arithmetic shown, so you can check every step yourself.</p>
+  <p>We're a small studio. We build free browser VR games, and we take on VR projects for businesses. We don't publish prices, and nothing here is a quote. What you'll get is the reasoning we'd want a client to understand before they talk to any VR game developers, us included.</p>
+
+  <h2>What actually drives the cost of a VR game?</h2>
+  <p>Almost all of the cost is labor. Engines are free or cheap to start, and hardware is a small line item next to salaries. So the real question is how many people you need and for how long. These are the factors that push that number up or down:</p>
+
+  <div class="tbl"><table>
+    <caption>Main cost drivers for a VR project</caption>
+    <thead><tr><th scope="col">Driver</th><th scope="col">Why it matters</th><th scope="col">Pushes cost up when...</th></tr></thead>
+    <tbody>
+      <tr><td>Scope</td><td>Every level, mechanic and menu is design, build and test time.</td><td>You want many levels, branching systems or multiplayer.</td></tr>
+      <tr><td>Interaction model</td><td>Hands, controllers and locomotion each need their own design and testing.</td><td>You need hand tracking plus controllers plus a flat-screen mode.</td></tr>
+      <tr><td>Art style</td><td>Custom 3D models, animation and audio take skilled hours.</td><td>You need realistic characters, many unique assets or voice acting.</td></tr>
+      <tr><td>Platform</td><td>Browser, standalone headset and PC VR each have different limits and release steps.</td><td>You target several stores, each with its own review.</td></tr>
+      <tr><td>Performance</td><td>Headsets must hold a steady frame rate or players get uncomfortable.</td><td>The art is dense or the target hardware is a mobile chip.</td></tr>
+      <tr><td>Testing</td><td>VR bugs often only show up in a headset, on a real body.</td><td>You need to cover several headset models and play styles.</td></tr>
+      <tr><td>Comfort and accessibility</td><td>Seated play, turning options and readable text widen your audience.</td><td>It's added late instead of planned from the start.</td></tr>
+      <tr><td>Life after launch</td><td>Browsers, headset software and stores keep changing.</td><td>You need ongoing content, events or support.</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>Notice that most of these are decisions, not fixed facts. That's good news. It means you have a lot of control over the final number if you make the choices early.</p>
+
+  <h2>What are the scope tiers for a VR project?</h2>
+  <p>It helps to sort VR work into three rough tiers. They aren't industry standards, just a useful way to think about size.</p>
+
+  <h3>Prototype or demo</h3>
+  <p><span class="pill">Smallest</span> A prototype answers one question: does this idea feel good in a headset? It might be a single room, one core mechanic and placeholder art. You don't ship it to a store. You use it to test the interaction, show stakeholders, and decide whether to keep going. Prototypes are cheap mistakes. If grabbing, throwing or moving around feels wrong, you find out in weeks instead of after months of art production.</p>
+
+  <h3>Small branded experience</h3>
+  <p><span class="pill">Middle</span> This is the tier many businesses actually need: a short, polished experience built around a product, a place, a lesson or an event. Think a five-to-fifteen-minute game, a virtual showroom with a playful twist, or a training scenario. It needs real art, comfort options, solid performance and enough testing that strangers can pick it up without help. It may live in a browser or on a store.</p>
+
+  <h3>Full commercial game</h3>
+  <p><span class="pill">Largest</span> A game sold on a store and judged against everything else there. Players expect hours of content, progression, settings, sound design, achievements, patches, and maybe multiplayer. This is where teams grow and timelines stretch to a year or more. Most of the eye-watering numbers you hear about VR gaming companies come from this tier.</p>
+
+  <p>The jump between tiers isn't just more of the same. Each step adds whole categories of work: store compliance, save systems, settings menus, localization, marketing assets. That's why a game with twice the levels can cost far more than twice as much.</p>
+
+  <h2>Which team roles does a VR game need?</h2>
+  <p>Small teams wear several hats, but the work itself doesn't go away. Someone has to do each of these jobs, even if one person covers three of them.</p>
+  <ul>
+    <li><strong>Game designer.</strong> Decides what the player does, how it feels, and how difficulty ramps. In VR this includes how players move and turn, which affects comfort.</li>
+    <li><strong>VR programmer.</strong> Builds interactions, physics, locomotion, menus, saving and platform integration. VR game programming has extra work flat games don't: hand and controller input, head tracking, and strict per-frame budgets.</li>
+    <li><strong>3D artist and animator.</strong> Models, textures, lighting and animation. VR art has to look good up close and still render fast on headset hardware.</li>
+    <li><strong>Audio.</strong> Spatial sound does a lot in VR. It tells players where to look and makes spaces feel real.</li>
+    <li><strong>QA tester.</strong> Plays every build in real headsets, logs bugs, checks comfort and repeats store checklists.</li>
+    <li><strong>Producer or project lead.</strong> Keeps scope, schedule and budget honest. On small projects this is often the studio lead.</li>
+  </ul>
+
+  <h3>What do these roles cost, using public wage data?</h3>
+  <p>The cleanest public source we know is the U.S. Bureau of Labor Statistics Occupational Outlook Handbook. It doesn't have a "VR developer" category, so we use the nearest matches. These are national medians, meaning half of workers earn more and half earn less.</p>
+
+  <div class="tbl"><table>
+    <caption>U.S. median pay for roles close to VR work (BLS, May 2025 wage data)</caption>
+    <thead><tr><th scope="col">BLS occupation</th><th scope="col">Median annual pay</th><th scope="col">Hourly</th><th scope="col">Source</th></tr></thead>
+    <tbody>
+      <tr><td>Software developers</td><td>$135,980</td><td>about $65.38 (annual ÷ 2,080 hours)</td><td><a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">BLS OOH, page modified Aug 27, 2026<span class="sr"> (opens in a new tab)</span></a></td></tr>
+      <tr><td>Software quality assurance analysts and testers</td><td>$104,300</td><td>about $50.14 (annual ÷ 2,080 hours)</td><td><a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">BLS OOH, page modified Aug 27, 2026<span class="sr"> (opens in a new tab)</span></a></td></tr>
+      <tr><td>Special effects artists and animators</td><td>$102,030</td><td>$49.06 (as published)</td><td><a href="https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm" target="_blank" rel="noopener">BLS OOH, page modified Oct 29, 2026<span class="sr"> (opens in a new tab)</span></a></td></tr>
+    </tbody>
+  </table></div>
+
+  <p>Wages aren't the full cost of a person. Employers also pay for benefits like insurance, paid leave and retirement. The BLS Employer Costs for Employee Compensation release for June 2026 says wages and salaries were 70.0% of total compensation costs for private industry workers, and benefits were 30.0% (<a href="https://www.bls.gov/news.release/ecec.nr0.htm" target="_blank" rel="noopener">BLS ECEC, released Sep 9, 2026<span class="sr"> (opens in a new tab)</span></a>). That's an average across all private jobs, not just tech, so we use it only as a rough adjustment below.</p>
+
+  <h2>What does the math look like for each tier?</h2>
+  <div class="callout"><p><strong>This is an illustration, not a quote.</strong> The figures below are median U.S. wages multiplied by time, so you can see how team size and schedule drive cost. They leave out office space, software, hardware, contractor markups, taxes, travel and studio profit. Real projects cost more or less depending on location, seniority and how well the scope holds.</p></div>
+
+  <p>Here's the method. Take each person's annual median pay, multiply by the share of the year they work on the project, and add it up. Then divide by 0.70 to roughly account for benefits, using the BLS 70/30 split above.</p>
+
+  <div class="tbl"><table>
+    <caption>Illustration: wage cost of three sample VR team setups at BLS medians</caption>
+    <thead><tr><th scope="col">Sample setup</th><th scope="col">Arithmetic (annual medians)</th><th scope="col">Wages only</th><th scope="col">With benefits (÷ 0.70)</th></tr></thead>
+    <tbody>
+      <tr><td>Prototype: 1 developer + 1 artist, 1 month</td><td>($135,980 + $102,030) ÷ 12</td><td>≈ $19,834</td><td>≈ $28,335</td></tr>
+      <tr><td>Small branded experience: 2 developers + 1 artist + 1 QA tester half-time, 3 months</td><td>(2 × $135,980 + $102,030 + 0.5 × $104,300) ÷ 4 = $426,140 ÷ 4</td><td>≈ $106,535</td><td>≈ $152,193</td></tr>
+      <tr><td>Full commercial game: 4 developers + 2 artists + 1 QA tester, 12 months</td><td>4 × $135,980 + 2 × $102,030 + $104,300</td><td>≈ $852,280</td><td>≈ $1,217,543</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>A few honest notes on these numbers. First, the team shapes are our examples, not a rule. Plenty of good VR games are made by fewer people over longer stretches, and plenty of studios staff up much more. Second, we left out design, audio and production as separate roles to keep the math readable; on a real project those hours land on someone. Third, medians hide a lot of spread. A senior developer in a high-cost city and a junior developer elsewhere can be far apart.</p>
+  <p>The useful takeaway isn't any single total. It's the shape: cost grows with people times months, and months grow fastest when scope is unclear. If a quote you receive is far below what the team and timeline it describes would cost at these wages, ask how. Sometimes there's a good reason, like reusable tech or lower-cost regions. Sometimes the plan is missing work.</p>
+
+  <h2>Does the engine choice change the cost?</h2>
+  <p>Engine licenses are rarely the big number, but they're worth knowing, because the terms can bite later.</p>
+  <ul>
+    <li><strong>Unity.</strong> Unity's pricing page lists Unity Personal as free for customers with up to $200,000 in revenue and funding. Above that, Unity Pro is listed at $2,310 per seat per year, and Unity says the Runtime Fee was canceled as of September 12, 2024 (<a href="https://unity.com/products/pricing-updates" target="_blank" rel="noopener">Unity pricing updates, read Nov 22, 2026<span class="sr"> (opens in a new tab)</span></a>). For the seven-person sample team above, if everyone needs a Pro seat, that's 7 × $2,310 = $16,170 a year.</li>
+    <li><strong>Unreal Engine.</strong> Epic's license is royalty-based for games: generally 5% of gross revenue above the first $1 million in lifetime gross revenue per product (<a href="https://www.unrealengine.com/en-US/eula" target="_blank" rel="noopener">Unreal Engine EULA, checked Nov 22, 2026<span class="sr"> (opens in a new tab)</span></a>). So a game that grossed $1.5 million would owe 5% of $500,000, or $25,000. Epic counts gross revenue before store fees, so read the terms closely.</li>
+    <li><strong>WebXR in the browser.</strong> WebXR is an open web standard from the W3C (<a href="https://www.w3.org/TR/webxr/" target="_blank" rel="noopener">WebXR Device API<span class="sr"> (opens in a new tab)</span></a>), so there's no engine license required to use it. Many browser VR projects use open-source libraries such as three.js, which is released under the MIT license (<a href="https://github.com/mrdoob/three.js/blob/dev/LICENSE" target="_blank" rel="noopener">three.js license<span class="sr"> (opens in a new tab)</span></a>).</li>
+  </ul>
+  <p>The bigger engine cost is indirect: hiring. Unity and Unreal have large talent pools and asset stores, which can save build time. Browser VR leans on web developers who understand 3D, which is a different, smaller pool. Pick the engine your team is fastest in, as long as it can reach the platform you need.</p>
+
+  <h2>WebXR browser game or native Quest app: which costs less?</h2>
+  <p>This is one of the biggest decisions in any VR project, because it changes not just the build but how people find and launch your game. We cover browser VR in more depth in our guide to <a href="/blog/webxr-games-quest-browser/">WebXR games in the Quest browser</a>.</p>
+
+  <div class="tbl"><table>
+    <caption>WebXR browser build compared with a native Quest app</caption>
+    <thead><tr><th scope="col">Factor</th><th scope="col">WebXR (browser)</th><th scope="col">Native app (Unity or Unreal)</th></tr></thead>
+    <tbody>
+      <tr><td>How players get it</td><td>Open a link. No install, no store.</td><td>Download from a store, or sideload for private use.</td></tr>
+      <tr><td>Store review</td><td>None. You publish when you're ready.</td><td>Store review and technical checks before release.</td></tr>
+      <tr><td>Store fee</td><td>None on the game itself.</td><td>Meta's default platform fee is 30% of sales unless otherwise agreed.</td></tr>
+      <tr><td>Reach beyond headsets</td><td>The same page can run on phones and computers with a flat-screen mode.</td><td>A flat-screen version is usually a separate build.</td></tr>
+      <tr><td>Performance ceiling</td><td>Lower. The browser adds overhead, so art and effects must be lean.</td><td>Higher. Closer access to the hardware.</td></tr>
+      <tr><td>Updates</td><td>Change the site and everyone gets it next load.</td><td>Ship a new build and, on stores, pass review again.</td></tr>
+      <tr><td>Discovery</td><td>You bring the traffic: search, links, QR codes, events.</td><td>The store can help people find you, but competition is heavy.</td></tr>
+      <tr><td>Best fit</td><td>Marketing, events, education, quick-try experiences.</td><td>Paid games, deep content, heavy graphics.</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>For many business projects, the browser wins on total cost because it removes store work and lets one build reach people without headsets. For a premium game that needs top-end graphics and store visibility, native usually makes more sense. Neither is "the cheap option" by default. A browser game with ambitious art can cost a lot in optimization alone.</p>
+
+  <h3>What small teams ship in the browser</h3>
+  <p>Our own games are a real-world example of browser scope. <a href="/play/">Virtual Reality Adventure</a> is a free game with seven worlds to explore, each with 12 gems and a golden relic to find. It runs in Chrome, Edge, Safari and Firefox on phones, tablets and computers, and in the Meta Quest browser. Its headset mode is still in early beta, which is itself a lesson: getting the flat-screen version right is one job, and tuning the headset experience is another. <a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak<span class="sr"> (opens in a new tab)</span></a> is a set of eleven seated VR escape rooms for Meta Quest, with a screen mode too. <a href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener">Attack of the AI<span class="sr"> (opens in a new tab)</span></a> is a seated VR space battle you can play with bare hands, controllers or mouse and keyboard. <a href="https://anotherdimensionvr.com/" target="_blank" rel="noopener">Another Dimension<span class="sr"> (opens in a new tab)</span></a> is a free VR puzzle platformer in the browser.</p>
+  <p>We share these as examples of the format, not as case studies with budgets. They show the kind of experience a small team can put online without a store, and they're free to try if you want to feel the difference between browser and native VR for yourself.</p>
+
+  <h2>What do app stores charge, and what do they require?</h2>
+  <p>If you go native, store terms belong in the budget from day one.</p>
+  <ul>
+    <li><strong>Meta Horizon Store.</strong> Meta's developer documentation says it removes "the platform fee (30% unless otherwise agreed)" along with any sales tax it collects, then pays the balance at the end of the monthly payment cycle (<a href="https://developers.meta.com/horizon/resources/publish-account-management-bank-tax/" target="_blank" rel="noopener">Meta developer docs, updated May 13, 2026<span class="sr"> (opens in a new tab)</span></a>). On a $20 sale, that's $6 to Meta and $14 to you, before any taxes Meta collects.</li>
+    <li><strong>Steam.</strong> If you also release a PC VR version, Steam Direct charges $100 per new app, which is recouped once the product reaches $1,000 in adjusted gross revenue (<a href="https://partner.steamgames.com/doc/gettingstarted/appfee" target="_blank" rel="noopener">Steamworks documentation, read Nov 22, 2026<span class="sr"> (opens in a new tab)</span></a>).</li>
+  </ul>
+  <p>The fee percentages matter most for paid games. For a free business experience, the bigger store cost is time: preparing builds, store art, privacy details, and passing technical checks. Meta publishes a set of Virtual Reality Checks (VRCs) that apps are tested against. Budget for at least one round of fixes after the first submission. It's common for teams to underestimate this step.</p>
+
+  <h2>Why does performance work cost so much?</h2>
+  <p>On a flat screen, a dropped frame is a small annoyance. In a headset, it can make people feel sick. That's why VR platforms set firm targets. Meta's performance check says interactive apps "must use a refresh rate of 72 Hz, 80 Hz, 90 Hz, 96 Hz, 100 Hz or 120 Hz" and "must maintain a rendering rate of at least 60 fps" (<a href="https://developers.meta.com/horizon/resources/vrc-quest-performance-1/" target="_blank" rel="noopener">VRC.Quest.Performance.1, updated Oct 22, 2025<span class="sr"> (opens in a new tab)</span></a>).</p>
+  <p>Standalone headsets run on mobile-class chips and draw the scene twice, once per eye. Hitting a steady frame rate there means cutting polygon counts, baking lighting, merging meshes, limiting transparent effects and profiling constantly. None of that shows up as a feature on a pitch deck, but it can take a real share of the schedule, especially near the end. Ask any studio how they plan to measure performance, on which device, and when they start.</p>
+  <p>Browser VR adds another layer. The browser itself uses some of the hardware budget, and you can't control every setting the way a native app can. That's part of why our browser games favor bold, simple art over photorealism. It's a style choice and a budget choice at the same time.</p>
+
+  <h2>How much testing on real headsets do you need?</h2>
+  <p>More than you'd guess. Emulators and desktop previews catch code bugs, but they can't tell you whether a menu is too close to the face, whether a grab feels sticky, or whether a turn makes someone queasy. That needs a person in a headset.</p>
+  <p>Plan for three kinds of testing:</p>
+  <ol>
+    <li><strong>Developer checks</strong> every day, in the headset, by the people building it.</li>
+    <li><strong>Structured QA</strong> against a checklist, covering every level, setting and input mode, plus store requirements if you're going native.</li>
+    <li><strong>Fresh-player tests</strong> with people who've never seen the project. They'll find the confusing parts the team can't see anymore.</li>
+  </ol>
+  <p>Each headset model you support adds testing time. So does each input mode: hand tracking, controllers, and a flat-screen fallback each need their own pass. One way to control cost is to pick a primary device and treat others as best effort, as long as you say so clearly.</p>
+
+  <h2>Do comfort and accessibility add cost?</h2>
+  <p>They add some, but less when planned early. Comfort features people commonly expect in VR include snap or smooth turning, teleport or smooth movement, a vignette during motion, height adjustment and the option to play seated. Seated play in particular opens a VR experience to people who can't or don't want to stand for long. We explain that design approach in our piece on <a href="/blog/seated-vr-games/">seated VR games</a>.</p>
+  <p>The expensive version is bolting these on at the end, when levels were designed around standing and walking. The cheap version is deciding on day one that every interaction must work from a chair, at arm's length. Readable text, clear audio cues and subtitles follow the same rule: cheap if planned, expensive if retrofitted.</p>
+
+  <h2>What happens after launch?</h2>
+  <p>A VR project isn't finished the day it goes live. Headset operating systems update, browsers change how they handle WebXR, and stores change their requirements. Something that worked perfectly at launch can break months later without anyone touching it.</p>
+  <p>Budget for at least a light maintenance plan: someone who checks the experience on current hardware and fixes what breaks. If the project is tied to a campaign or event, decide in advance when it will be retired. If it's a game you want to grow, plan content updates as their own mini-projects, each with design, build and test time. For the wage math, a maintenance plan is just the same formula with a smaller share of a person's year.</p>
+
+  <h2>How do you scope a VR project to a budget?</h2>
+  <p>Flip the usual question. Instead of asking what your idea costs, start from what you can spend and design the best experience that fits. Here's how we'd approach it:</p>
+  <ol>
+    <li><strong>Name one goal.</strong> Sell a product, teach a skill, wow an event crowd, or build a game people pay for. One goal makes every cut easier.</li>
+    <li><strong>Choose the platform early.</strong> Browser or store changes the team, the testing and the timeline. Don't leave it for later.</li>
+    <li><strong>Protect the core interaction.</strong> Spend first on the one thing players do most, and make it feel great. Everything else is secondary.</li>
+    <li><strong>Cut content, not quality.</strong> Three polished minutes beat thirty rough ones. Fewer levels, fewer unique assets, one input mode done well.</li>
+    <li><strong>Prototype before you commit.</strong> A short prototype is the cheapest way to find out if the idea works in a headset.</li>
+    <li><strong>Reserve time for the end.</strong> Performance tuning, store fixes and fresh-player testing always take longer than planned. Keep a buffer.</li>
+    <li><strong>Plan the day after launch.</strong> Decide who maintains it and for how long, and put that in the budget too.</li>
+  </ol>
+  <p>Done this way, a tight budget doesn't have to mean a bad experience. It means a smaller, sharper one. If you'd like help shaping a brief like this, you can <a href="/hire/">tell us about your project</a> and we'll talk through scope options before anyone mentions a number.</p>
+
+  <h2>What questions should you ask any VR studio before hiring?</h2>
+  <p>Whether you're comparing VR game developers, freelancers or larger VR gaming companies, these questions separate a plan from a pitch. Good studios will be glad you asked.</p>
+  <ul>
+    <li>Can I play something you've shipped, in a headset, today?</li>
+    <li>Which headsets and browsers will you test on, and who owns those devices?</li>
+    <li>What frame rate will you target, on which device, and how will you measure it?</li>
+    <li>Browser or native: why do you recommend that for my goal?</li>
+    <li>How is your estimate built? Can you show roles, hours or weeks for each phase?</li>
+    <li>What's included, and what's extra? Art, audio, store submission, maintenance?</li>
+    <li>What comfort and accessibility options will be in the first version?</li>
+    <li>How do you handle scope changes mid-project?</li>
+    <li>Who owns the code, art and accounts when the project ends?</li>
+    <li>What happens if a headset or browser update breaks it after launch?</li>
+    <li>Will you build a short prototype first, so we can test the idea before the full commitment?</li>
+    <li>Who will actually do the work, and will they be on calls with us?</li>
+  </ul>
+  <p>Pay attention to how they answer the estimate question. A studio that can explain its numbers in terms of people and time is giving you something you can check against public data, like the wage figures above. A studio that can't is asking you to trust a guess.</p>
+
+  <h2>Where does that leave your project?</h2>
+  <p>VR game development costs what the people and the months cost, plus the store, engine and testing realities of your chosen platform. You can't get an honest number without a clear scope, but you can absolutely control the scope. Start small, prove the core idea in a headset, choose your platform on purpose, and budget for the unglamorous work at the end.</p>
+  <p>If you're weighing a VR game or experience for your business, we'd be happy to hear about it. Visit our <a href="/hire/">hire page</a> and tell us about your project: the goal, the audience and the timeline. We'll give you a straight read on what's realistic. You can also read our <a href="/mission/">mission</a> to see how we think about building VR that more people can actually play.</p>
+
+  <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+    <details><summary>Is there a typical price for a VR game?</summary><p>No honest single number exists. Cost is mostly people multiplied by time, and the time depends on scope, platform, art style and how much testing and polish you need. Use public wage data to sanity-check any quote you get, and ask the studio to show how they built it.</p></details>
+    <details><summary>Is a WebXR browser game cheaper to build than a Quest app?</summary><p>It often costs less to ship, because there is no store review and one build runs on headsets, phones and computers. It isn't automatically cheaper to make, though. Browsers have tighter performance limits, so you still pay for optimization and real headset testing.</p></details>
+    <details><summary>Do Unity or Unreal charge a fee to make a VR game?</summary><p>Unity Personal is free under $200,000 in revenue and funding, and Unity Pro is listed at $2,310 per seat per year above that. Unreal Engine is free to start, with a 5% royalty on gross revenue above the first $1 million per product. Check both official pages before you budget, since terms change.</p></details>
+    <details><summary>How much does the Meta Horizon Store take from each sale?</summary><p>Meta's developer documentation says the platform fee is 30% unless otherwise agreed. Meta deducts that fee and any sales tax it collects, then pays the balance to the developer at the end of the monthly payment cycle.</p></details>
+    <details><summary>What frame rate does a Quest game need?</summary><p>For Meta Horizon Store apps, Meta's performance check says interactive apps must use a refresh rate of 72, 80, 90, 96, 100 or 120 Hz and keep a rendering rate of at least 60 frames per second. Hitting that on standalone hardware is real work and belongs in the budget.</p></details>
+    <details><summary>Can I start with a small prototype instead of a full game?</summary><p>Yes, and it's usually the smartest first spend. A short prototype tests whether the core interaction feels good in a headset before you pay for content, polish and store submission. It also gives you something concrete to show partners or stakeholders.</p></details>
+    <details><summary>What should I have ready before I contact a VR studio?</summary><p>Bring the goal, the audience, where players will find it, which headsets matter, a rough session length, your deadline and the budget range you can commit. A clear brief lets a studio scope honestly instead of guessing, and it makes quotes from different studios comparable.</p></details>
+  </section>
+
+  <aside class="author" aria-label="About the author"><div class="av" aria-hidden="true">ZW</div><div><p><strong>Zach Wennstedt</strong>, founder of madwackd.ai studio. Zach designs the studio's free browser VR games, built to be playable seated on Meta Quest, PC and phone. <a href="/mission/">Read our mission</a>.</p></div></aside>
+
+  <h2>Keep reading</h2>
+  <div class="related"><a href="/blog/webxr-games-quest-browser/">WebXR games in the Quest browser</a><a href="/blog/seated-vr-games/">Seated VR games</a><a href="/hire/">Hire us to build your VR game</a></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><h2>Play free</h2><ul>
+      <li><a href="/play/">Virtual Reality Adventure</a></li>
+      <li><a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak escape rooms<span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener">Attack of the AI<span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a href="https://anotherdimensionvr.com/" target="_blank" rel="noopener">Another Dimension<span class="sr"> (opens in a new tab)</span></a></li>
+    </ul></div>
+    <div><h2>Studio</h2><ul><li><a href="/mission/">Mission and blueprint</a></li><li><a href="/hire/">Hire us to build your VR game</a></li><li><a href="/blog/">Blog</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+    <div><h2>More worlds</h2><ul><li><a href="https://worldvrmall.com/" rel="nofollow noopener" target="_blank">World VR Mall<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://allofus.one/" rel="nofollow noopener" target="_blank">All of Us VR<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://www.madwackd.ai/" rel="noopener" target="_blank">madwackd.ai studio<span class="sr"> (opens in a new tab)</span></a></li></ul></div>
+  </div>
+  <p style="margin-top:28px">© 2026 Zach Wennstedt · madwackd.ai studio, VR gaming division. Our games are free while in beta.</p>
+</div></footer>
+</body>
+</html>

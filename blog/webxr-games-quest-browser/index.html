@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebXR Games: How to Play Free VR in the Quest Browser</title>
+<meta name="description" content="How to play free WebXR games in the Meta Quest Browser with no install: setup steps, browser vs. store apps, comfort tips, no-headset play and fixes.">
+<link rel="canonical" href="https://virtualrealityadventure.com/blog/webxr-games-quest-browser/">
+<meta name="theme-color" content="#070b1a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Virtual Reality Adventure">
+<meta property="og:title" content="WebXR Games: How to Play Free VR in the Quest Browser">
+<meta property="og:description" content="A practical guide to browser VR games on Quest 3 and 3S: launching them, honest trade-offs vs. store apps, playing without a headset, and fixing common problems.">
+<meta property="og:url" content="https://virtualrealityadventure.com/blog/webxr-games-quest-browser/">
+<meta property="og:image" content="https://virtualrealityadventure.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D97J259274"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D97J259274',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://virtualrealityadventure.com/#org","name":"madwackd.ai studio","alternateName":"madwackd.ai studio VR gaming division","url":"https://virtualrealityadventure.com/","logo":"https://virtualrealityadventure.com/assets/logo-512.png","founder":{"@id":"https://virtualrealityadventure.com/#zach"},"sameAs":["https://www.madwackd.ai/"]},
+ {"@type":"Person","@id":"https://virtualrealityadventure.com/#zach","name":"Zach Wennstedt","jobTitle":"Founder and game designer","url":"https://virtualrealityadventure.com/mission/#team","worksFor":{"@id":"https://virtualrealityadventure.com/#org"}},
+ {"@type":"BlogPosting","@id":"https://virtualrealityadventure.com/blog/webxr-games-quest-browser/#post","headline":"WebXR Games: How to Play Free VR Games in the Meta Quest Browser","description":"How to play free WebXR games in the Meta Quest Browser with no install: setup steps, browser vs. store apps, comfort tips, no-headset play and fixes.","image":"https://virtualrealityadventure.com/assets/og.jpg","author":{"@id":"https://virtualrealityadventure.com/#zach"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"},"datePublished":"2026-11-22","dateModified":"2026-11-22","mainEntityOfPage":"https://virtualrealityadventure.com/blog/webxr-games-quest-browser/","inLanguage":"en"},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://virtualrealityadventure.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://virtualrealityadventure.com/blog/"},{"@type":"ListItem","position":3,"name":"WebXR games guide","item":"https://virtualrealityadventure.com/blog/webxr-games-quest-browser/"}]},
+ {"@type":"FAQPage","@id":"https://virtualrealityadventure.com/blog/webxr-games-quest-browser/#faq","mainEntity":[
+  {"@type":"Question","name":"Are WebXR games free?","acceptedAnswer":{"@type":"Answer","text":"Many are, but it's up to each developer. A WebXR game is a web page, so there's no store checkout, yet a developer can still charge, run ads or lock features behind an account. Our four games are free while they're in beta."}},
+  {"@type":"Question","name":"Do WebXR games work on Quest 3 and Quest 3S?","acceptedAnswer":{"@type":"Answer","text":"Yes. Meta Quest Browser supports WebXR, and Meta's browser documentation lists Quest 3 and Quest 3S among the headsets it identifies. How well a given game runs still depends on how its developer built and tested it."}},
+  {"@type":"Question","name":"Can I play browser VR games without a headset?","acceptedAnswer":{"@type":"Answer","text":"Often, yes. Many WebXR games also run as normal 3D games on a computer or phone, using a mouse, keyboard or touch. Whether a flat mode exists is the developer's choice, so check the game's page."}},
+  {"@type":"Question","name":"Why don't I see an Enter VR button?","acceptedAnswer":{"@type":"Answer","text":"Usually the page hasn't finished loading, the game has no headset mode, or the browser didn't report WebXR support. Reload the page, make sure the address starts with https, and try it in Meta Quest Browser rather than another app's built-in viewer."}},
+  {"@type":"Question","name":"Do I need to install anything to play WebXR games?","acceptedAnswer":{"@type":"Answer","text":"No. On Quest you open the game's web address in Meta Quest Browser and tap the game's VR button. Some developers also package their web game as an app for the Meta Horizon Store, but the website version needs no install."}},
+  {"@type":"Question","name":"Is WebXR the same as WebVR?","acceptedAnswer":{"@type":"Answer","text":"No. WebVR was an older browser API that only handled virtual reality. WebXR is its successor standard and covers both VR and augmented reality, so old WebVR-only pages may not work in current browsers."}},
+  {"@type":"Question","name":"Do WebXR games work on iPhone?","acceptedAnswer":{"@type":"Answer","text":"Not in headset mode. Can I Use lists Safari on iOS as not supporting the WebXR Device API, so on an iPhone you'll get a game's flat touch-screen version, if it has one."}},
+  {"@type":"Question","name":"Do browser VR games save my progress?","acceptedAnswer":{"@type":"Answer","text":"It depends on the game. Many save to the browser's own storage on that device, which means clearing site data wipes your progress and it won't follow you to another device. Virtual Reality Adventure saves gems, relics and unlocked worlds in the browser you play on."}}
+ ]}
+]}
+</script>
+</head>
+<body class="page-inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#ff5fc8"/></linearGradient></defs><ellipse cx="32" cy="24" rx="24" ry="8" fill="url(#lg)"/><path d="M10 25 L32 58 L54 25 Z" fill="#3b2f6e"/><path d="M20 25 L32 46 L44 25Z" fill="#5a4aa0"/></svg><span>Virtual Reality Adventure</span></a>
+  <nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/" aria-current="page">Blog</a><a href="/hire/">Hire us</a></nav>
+</div></header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">WebXR games guide</li></ol></nav>
+<main id="main" class="article">
+  <p class="eyebrow">Guides</p>
+  <h1>WebXR Games: How to Play Free VR Games in the Meta Quest Browser</h1>
+  <div class="meta"><span>By <a href="/mission/#team">Zach Wennstedt</a></span><span>Published <time datetime="2026-11-22">Nov 22, 2026</time></span><span>Updated <time datetime="2026-11-22">Nov 22, 2026</time></span><span>15 min read</span></div>
+  <div class="summary"><p><strong>Short answer:</strong> WebXR games are VR games that run inside a web browser. On a Quest 3 or 3S, open Meta Quest Browser, go to the game's web address, let it load, then press its Enter VR button. There's nothing to install. Many of the same games also play on a PC or phone without a headset.</p></div>
+
+  <p>I build browser VR games for a living, and the question I hear most isn't about graphics or genres. It's "wait, I can just open a link?" Yes, you can. This guide covers what's actually happening when you do, how to launch a game on a Quest without fumbling, where browser games beat store apps and where they don't, and what to try when the VR button refuses to show up.</p>
+
+  <h2>What is WebXR, in plain English?</h2>
+  <p>WebXR is a web standard that lets a website talk to a VR or AR headset. MDN describes the <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API">WebXR Device API</a> as the piece that lets a web app find a headset, draw a 3D scene to it at the right frame rate and track the movement of your controllers. The specification is maintained at the W3C; as of this writing the <a href="https://www.w3.org/TR/webxr/">WebXR Device API spec</a> is a Candidate Recommendation Draft, with editors from Google and Meta.</p>
+  <p>Put simply, a WebXR game is a web page that knows how to become a VR world. On a laptop it's a 3D game in a browser tab. In a headset browser it can ask for permission to take over your view, and then you're standing (or sitting) inside it.</p>
+  <p>You may still run into the older name, WebVR. That was an earlier API that only handled VR; MDN notes that WebXR covers both VR and augmented reality. If you find a page that only says "WebVR," it may be old enough that it no longer works in current browsers. Meta even keeps a developer guide for <a href="https://developers.meta.com/horizon/documentation/web/port-vr-xr/">porting WebVR content to WebXR</a>, which tells you which direction things went.</p>
+
+  <h3>Why does the Quest handle WebXR well?</h3>
+  <p>Meta's own browser is built for it. Meta's <a href="https://developers.meta.com/horizon/documentation/web/browser-intro/">Meta Quest Browser overview</a> says the browser is based on the open-source Chromium engine and is optimized for WebXR and WebGL. Its <a href="https://developers.meta.com/horizon/documentation/web/browser-specs/">browser specs page</a> lists Quest 3 and Quest 3S among the headsets the browser identifies itself on. So the support isn't a side project; it's part of how the headset's browser is meant to be used.</p>
+
+  <h2>What do you need before you start?</h2>
+  <p>Not much. Here's the short pre-flight checklist I'd give a friend borrowing my headset:</p>
+  <ul>
+    <li><strong>A Quest headset with Meta Quest Browser.</strong> It ships on the headset. If you've never opened it, find it in your app library.</li>
+    <li><strong>A decent Wi-Fi connection.</strong> The game downloads when you open it. The first load is the slow one; after that, your browser may cache some files.</li>
+    <li><strong>Charged controllers, or hands ready.</strong> Some games support hand tracking and some don't. Check the game's page before you put the controllers down.</li>
+    <li><strong>A clear play space and a set boundary.</strong> Meta's help center has a guide to <a href="https://www.meta.com/help/quest/articles/in-vr-experiences/oculus-features/boundary/">setting up your boundary on Meta Quest</a> (the feature used to be called Guardian). For seated games, a small stationary space is usually enough.</li>
+    <li><strong>A chair without wheels, if you plan to sit.</strong> A swivel chair that rolls is a great way to drift into a desk.</li>
+    <li><strong>The exact web address.</strong> Typing URLs with a virtual keyboard is tedious. Bookmark the game once and you're done.</li>
+  </ul>
+
+  <h2>How do you launch a WebXR game on Quest 3 or 3S, step by step?</h2>
+  <p>This works the same way on almost every WebXR game, because the standard requires the same basic flow.</p>
+  <ol>
+    <li><strong>Open Meta Quest Browser.</strong> It opens as a flat window floating in front of you.</li>
+    <li><strong>Go to the game's address.</strong> Type it, open a bookmark, or follow a link. Make sure the address starts with <code>https://</code>. MDN notes that WebXR is limited to <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API">secure contexts</a> in some or all supporting browsers, so a page served over plain, unencrypted http may never offer VR.</li>
+    <li><strong>Wait for it to finish loading.</strong> Game files can be large. If you press buttons before the 3D scene appears, the VR button may not be ready yet.</li>
+    <li><strong>Press the game's VR button.</strong> It might say Enter VR, Play in VR, or show a headset icon. It's part of the game's page, not a browser menu item.</li>
+    <li><strong>Answer the permission prompt, if one appears.</strong> The browser may ask whether this site can use VR, and some games also ask for extras like hand tracking or a room scan. Read what's being asked and allow only what you want.</li>
+    <li><strong>Play.</strong> The flat window disappears and the game fills your view.</li>
+    <li><strong>Exit when you're done.</strong> Most games have their own exit option. You can also press the Meta button on the right controller to bring up the system menu. With hand tracking, Meta's <a href="https://developers.meta.com/horizon/documentation/web/webxr-hands/">WebXR hands documentation</a> says a palm pinch on the left hand exits the WebXR session.</li>
+  </ol>
+
+  <h3>Why do you have to press a button at all?</h3>
+  <p>It's a safety rule built into the standard. MDN's page on <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Permissions_and_security">WebXR permissions and security</a> explains that a site can only start an immersive VR session from code that runs in response to something the user did, like a click, and only while the page is active and focused. In other words, a website can't throw you into VR just because you opened a link. You always get the last word. If you open a link and nothing happens until you tap a button, that's the system working as designed, not a bug.</p>
+
+  <div class="callout"><p><strong>Tip:</strong> Bookmark the games you like in Meta Quest Browser. Next time you can jump straight to them from the browser's start page instead of pecking out the address on a virtual keyboard.</p></div>
+
+  <h2>Browser games vs. Store apps: what's the honest trade-off?</h2>
+  <p>Browser VR isn't a replacement for the Meta Horizon Store. It's a different set of trade-offs, and both have their place. Here's how I'd lay it out, based on how each one is delivered rather than on any specific game.</p>
+  <div class="tbl"><table>
+    <caption class="sr">Comparison of WebXR browser games and Meta Horizon Store apps</caption>
+    <thead><tr><th scope="col">Question</th><th scope="col">WebXR game in the browser</th><th scope="col">Store app</th></tr></thead>
+    <tbody>
+      <tr><td>Do I install it?</td><td>No. You open a web address.</td><td>Yes. It downloads to your headset's storage.</td></tr>
+      <tr><td>How do I find it?</td><td>Links, bookmarks, search, developer sites.</td><td>Browsing and searching the store on the headset.</td></tr>
+      <tr><td>Does it work offline?</td><td>Usually not. Most need a connection to load.</td><td>Generally yes once installed, unless the game is online-only.</td></tr>
+      <tr><td>Updates</td><td>You get the newest version every time you load the page.</td><td>Installed through the store's update system.</td></tr>
+      <tr><td>Graphics and performance</td><td>Runs inside the browser, so developers work within its limits and usually keep scenes lighter.</td><td>Native apps can use the hardware more directly.</td></tr>
+      <tr><td>Other devices</td><td>The same link can often run on PC and phone, too.</td><td>Tied to the platform it was built for.</td></tr>
+      <tr><td>Saves</td><td>Often stored in the browser on that one device.</td><td>Handled by the app and the platform.</td></tr>
+      <tr><td>Sharing</td><td>Send a link.</td><td>Share a store page; the other person installs it.</td></tr>
+    </tbody>
+  </table></div>
+  <p>The line between the two is blurrier than it looks. Meta's documentation on <a href="https://developers.meta.com/horizon/documentation/web/pwa-overview/">progressive web apps for Quest</a> explains that developers can package a web app, including an immersive WebXR one, for optional listing in the Meta Horizon Store, while the web version stays available on its own site. So a "store app" might be a web game underneath.</p>
+
+  <h3>Where do browser games actually win?</h3>
+  <p>Speed of trying something. If a friend sends you a link, you can be inside the game in under a minute without giving up storage space or handing over a payment card. That makes the browser a good place for short experiments, demos, puzzles and seated games you play in short bursts. It's also the only route where one game can follow you from a laptop to a phone to a headset.</p>
+
+  <h3>Where do store apps still win?</h3>
+  <p>Big, detailed worlds and long sessions with lots happening on screen. Meta's <a href="https://developers.meta.com/horizon/documentation/web/webxr-perf-bp/">WebXR performance guidance</a> points out that Quest headsets have to render at very high frame rates, using 90 frames per second as an example, and lists things like real-time shadows, many lights and big transparent effects as common causes of slowdowns. Browser developers work around those limits all the time. If you want the most demanding graphics, the store is still where they live.</p>
+
+  <h2>How do you stay comfortable, especially when seated?</h2>
+  <p>Comfort is mostly about how a game moves you, and that's set by the developer. Still, you have more control than you might think. These tips aren't medical advice; they're the habits that make sessions go better for me and our testers.</p>
+  <ul>
+    <li><strong>Pick seated games when you want to sit.</strong> A game designed for a chair puts controls and objects within reach. A standing game played seated often leaves things too high or too far away.</li>
+    <li><strong>Look for comfort settings first.</strong> Before you start moving, open the game's settings. Common options include snap turning (turning in fixed steps rather than smoothly) and a comfort vignette that darkens the edges of your view while you move.</li>
+    <li><strong>Recenter your view.</strong> If the world feels tilted or off to one side after you sit down, hold the Meta button on the right controller to recenter.</li>
+    <li><strong>Keep sessions short at first.</strong> Browser games are easy to drop in and out of, so use that. Stop when you feel off, and come back later.</li>
+    <li><strong>Mind the cable and the chair.</strong> If you play tethered to a PC or charging cable, route it behind the chair so you don't wind it around yourself.</li>
+    <li><strong>Use a stationary boundary.</strong> For seated play, a small stationary boundary is usually enough and stops the system from warning you every time you lean.</li>
+  </ul>
+  <p>If seated play is your main interest, we've written a separate guide to <a href="/blog/seated-vr-games/">seated VR games</a> that goes deeper on chair setups and what makes a game chair-friendly.</p>
+
+  <h2>Can you play VR games in a browser without a headset?</h2>
+  <p>Often, yes. Because a WebXR game is a 3D web page first, many developers also let you play on a normal screen. Whether you can, and how good it feels, depends entirely on the game. Here's what to expect on each kind of device.</p>
+
+  <h3>On a PC or laptop</h3>
+  <p>This is usually the smoothest no-headset option. A game with a flat mode typically uses the mouse to look and the keyboard to move, often with WASD keys. These games draw their 3D with WebGL, which mainstream desktop browsers support. If it's been switched off, the game may not start: Another Dimension's site, for example, warns players when that happens and suggests a browser to switch to.</p>
+  <p>If you're curious what the VR mode looks like without owning a headset, Meta released the <a href="https://github.com/meta-quest/immersive-web-emulator">Immersive Web Emulator</a>, a Chromium browser extension that pretends to be a Quest headset and controllers. It's a developer tool, and the repository has been archived, so treat it as a curiosity rather than a way to play.</p>
+
+  <h3>On a phone or tablet</h3>
+  <p>Touch controls work well for slower games such as exploration and puzzles. Expect on-screen buttons or drag-to-look controls. On an iPhone or iPad, you'll get the flat version only: <a href="https://caniuse.com/webxr">Can I Use</a> lists Safari on iOS as not supporting the WebXR Device API. On Android, Can I Use shows partial support in Chrome, so a game may or may not offer phone-based VR there.</p>
+
+  <h3>On a PC VR headset</h3>
+  <p>Can I Use lists partial WebXR support in desktop Chrome and Edge. In practice, many PC VR setups can run WebXR games through those browsers, but it depends on your headset software. If a game won't enter VR on PC, try it on Quest in Meta Quest Browser, which is where most WebXR developers test first.</p>
+
+  <div class="tbl"><table>
+    <caption class="sr">Where WebXR headset mode is available, according to Can I Use</caption>
+    <thead><tr><th scope="col">Browser</th><th scope="col">WebXR status on Can I Use</th><th scope="col">What that means for you</th></tr></thead>
+    <tbody>
+      <tr><td>Meta Quest Browser</td><td>Not listed separately; Meta documents WebXR support</td><td>The main place to play WebXR games in a headset.</td></tr>
+      <tr><td>Chrome (desktop)</td><td>Partial support</td><td>Flat play works; VR depends on your PC headset setup.</td></tr>
+      <tr><td>Edge (desktop)</td><td>Partial support</td><td>Same as Chrome.</td></tr>
+      <tr><td>Firefox (desktop)</td><td>Disabled by default</td><td>Flat play only, in practice.</td></tr>
+      <tr><td>Safari (Mac)</td><td>Not supported or disabled by default</td><td>Flat play only.</td></tr>
+      <tr><td>Safari (iPhone, iPad)</td><td>Not supported</td><td>Flat touch play only.</td></tr>
+      <tr><td>Chrome (Android)</td><td>Partial support</td><td>Flat play; VR varies by game and phone.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Browser support changes with new releases, so check the live <a href="https://caniuse.com/webxr">Can I Use WebXR table</a> if this matters for your setup.</p>
+
+  <h2>Why isn't it working? A troubleshooting table</h2>
+  <p>Most problems with browser VR come down to a handful of causes. Work down this table before you give up on a game.</p>
+  <div class="tbl"><table>
+    <caption class="sr">Common WebXR problems on Quest and how to fix them</caption>
+    <thead><tr><th scope="col">Problem</th><th scope="col">Likely cause</th><th scope="col">What to try</th></tr></thead>
+    <tbody>
+      <tr><td>No Enter VR button</td><td>Page still loading, no headset mode in this game, or the page isn't on a secure https address</td><td>Wait for the scene to appear, reload, check the address starts with <code>https://</code>, and confirm the game lists VR support.</td></tr>
+      <tr><td>Button is there but nothing happens</td><td>The page lost focus, or a permission was declined earlier</td><td>Tap inside the page once, then press the button again. Reload the page to get a fresh permission prompt.</td></tr>
+      <tr><td>"VR not supported" message</td><td>Opened in an in-app viewer (from a chat or social app) instead of the real browser</td><td>Copy the link and open it in Meta Quest Browser directly.</td></tr>
+      <tr><td>Game is embedded in another site and won't go VR</td><td>The host page didn't grant the WebXR permission to the embedded frame</td><td>Open the game's own address in a new tab. MDN explains that VR sessions are refused unless the <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Permissions_and_security"><code>xr-spatial-tracking</code> permission policy</a> allows it.</td></tr>
+      <tr><td>Boundary keeps popping up</td><td>A roomscale boundary that's too small, or you're leaning past it</td><td>Redraw it, or switch to a stationary boundary for seated games.</td></tr>
+      <tr><td>Hands don't work</td><td>The game only supports controllers, or hand tracking is off on the headset</td><td>Check the game's page for hand support, and turn hand tracking on in the headset's settings.</td></tr>
+      <tr><td>Choppy or stuttering frames</td><td>A heavy scene, other tabs running, or weak Wi-Fi still streaming files</td><td>Close other tabs, let the game finish loading, and lower in-game quality if there's an option.</td></tr>
+      <tr><td>Progress disappeared</td><td>Browser data was cleared, or you played on a different device or browser</td><td>Most browser games save locally. Play on the same device and browser, and don't clear site data for games you care about.</td></tr>
+      <tr><td>Game exits VR by itself</td><td>A system gesture, like the left-hand palm pinch Meta reserves for exiting</td><td>Keep your left palm turned away from your face during play if the game uses hand tracking.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>What if you're a developer chasing a bug?</h3>
+  <p>Meta documents how to inspect a page running in the headset from your computer. Their <a href="https://developers.meta.com/horizon/documentation/web/browser-remote-debugging/">remote debugging guide</a> walks through enabling developer mode, connecting over USB with ADB and opening <code>chrome://inspect</code> in desktop Chrome to see the headset's tabs. That's how you see the console errors that never show up inside VR.</p>
+
+  <h2>Where can you find WebXR games?</h2>
+  <p>There's no single official directory for every WebXR game, which is both the charm and the annoyance of the web. These are the places worth checking:</p>
+  <ul>
+    <li><strong>Meta Quest Browser's own start page.</strong> Meta's <a href="https://developers.meta.com/horizon/documentation/web/browser-intro/">browser overview</a> mentions featured VR experiences you can discover there. It changes over time, so look again now and then.</li>
+    <li><strong>The Meta Horizon Store.</strong> Some web games are listed there as packaged web apps, as Meta's <a href="https://developers.meta.com/horizon/documentation/web/pwa-overview/">PWA documentation</a> describes. They install like other apps but are built on web tech.</li>
+    <li><strong>Developer and studio sites.</strong> Small studios, including ours, often host games on their own domains. Search for terms like "webxr games" or "browser vr games" and look for pages that say which headsets they've tested on.</li>
+    <li><strong>Framework showcases.</strong> Popular WebXR libraries tend to keep galleries of projects built with them. Quality varies, but it's a good source of small, odd and interesting experiments.</li>
+    <li><strong>Game jams.</strong> Web and VR game jams produce a lot of short, free browser games. Expect rough edges.</li>
+  </ul>
+
+  <h3>How can you tell if a WebXR game is worth your time?</h3>
+  <p>A few quick signals help. Does the page say which headsets and browsers it's been tested on? Does it tell you whether it supports hands, controllers, or both? Is there a way to play seated or standing? Does it explain how saves work? A developer who answers those questions up front usually cared about the rest, too. Be wary of any page that pushes you to sign in or pay before you've seen a single frame.</p>
+
+  <h2>Which free browser VR games do we make?</h2>
+  <p>Full disclosure: these four are ours, made by madwackd.ai studio's VR gaming division. They're free while they're in beta. I'm including them because they show the range of what a browser game can do, and because I can tell you exactly what each one supports, including where they fall short.</p>
+
+  <div class="tbl"><table>
+    <caption class="sr">Our four browser VR games compared</caption>
+    <thead><tr><th scope="col">Game</th><th scope="col">What it is</th><th scope="col">Ways to play</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/play/">Virtual Reality Adventure</a></td><td>Exploration game across seven 3D worlds, with an animated guide named Coburn</td><td>Best on PC and phone today, with headset support in early beta</td></tr>
+      <tr><td><a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak<span class="sr"> (opens in a new tab)</span></a></td><td>Eleven escape rooms you solve from a chair</td><td>Meta Quest, or a regular screen with mouse and keyboard</td></tr>
+      <tr><td><a href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener">Attack of the AI<span class="sr"> (opens in a new tab)</span></a></td><td>Seated space battle from a cockpit</td><td>Quest 3 controllers, bare-hands mode, or mouse and keyboard</td></tr>
+      <tr><td><a href="https://anotherdimensionvr.com/" target="_blank" rel="noopener">Another Dimension<span class="sr"> (opens in a new tab)</span></a></td><td>VR puzzle platformer</td><td>In the browser; needs WebGL turned on</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Virtual Reality Adventure</h3>
+  <p>Our flagship is an exploration game with seven worlds to wander through, guided by a character named Coburn. You collect gems and relics, and your progress saves automatically in the browser on the device you play on. I'll be straight about where it stands: it's best on PC and phone today, with headset support in early beta. The VR mode hasn't been fully tested on headsets yet, so expect rough spots if you try it on a Quest. Its settings include snap turning and a comfort vignette. <a href="/play/">Play Virtual Reality Adventure</a> in any current browser.</p>
+
+  <h3>SeatBreak</h3>
+  <p>SeatBreak is a set of eleven escape rooms built to be solved without leaving your chair. In a headset you lean to glide around, or point at the floor and pinch to move, and you interact by poking, pinching or looking at objects for a moment. On a regular screen it switches to drag-to-look, click to use and WASD to move. Rooms come in Easy, Medium, Hard and Expert, and there's an optional room scan that asks Quest for permission before outlining your real furniture.</p>
+
+  <h3>Attack of the AI</h3>
+  <p>This one puts you in a seated space-battle cockpit. You pick an upright or reclined seat, and a turning-comfort setting offers Normal or Gentle. On Quest 3 you fly with the controller sticks and triggers with your arms on the armrests; in bare-hands mode you make a fist to grab the flight sticks. There's also a mouse-and-keyboard mode for flat screens. Its room mode is marked as an early preview.</p>
+
+  <h3>Another Dimension</h3>
+  <p>Another Dimension is a VR puzzle platformer that runs in the browser. It needs WebGL, and the site will tell you if your browser has it switched off. It names Chrome, Edge, Safari, Firefox and Meta Quest Browser as browsers to try.</p>
+
+  <p>If you're a studio or brand thinking about a browser VR game of your own, see how we work on our <a href="/hire/">hire us</a> page, or read our post on <a href="/blog/cost-to-make-a-vr-game/">what it costs to make a VR game</a>. Our <a href="/mission/">mission page</a> explains why we build for the browser first.</p>
+
+  <h2>What's the quick recap?</h2>
+  <ul>
+    <li>WebXR is the web standard that lets a browser page become a VR scene. Meta Quest Browser supports it.</li>
+    <li>To play: open the browser, go to an <code>https://</code> address, wait for it to load, press the game's VR button, and allow the prompt.</li>
+    <li>Browser games trade top-end graphics and offline play for no installs, instant updates and cross-device play.</li>
+    <li>Many WebXR games also run on PC and phone; iPhones get the flat version only.</li>
+    <li>When something breaks, it's usually loading, permissions, the wrong browser or the boundary.</li>
+  </ul>
+
+  <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>
+    <details><summary>Are WebXR games free?</summary><p>Many are, but it's up to each developer. A WebXR game is a web page, so there's no store checkout, yet a developer can still charge, run ads or lock features behind an account. Our four games are free while they're in beta.</p></details>
+    <details><summary>Do WebXR games work on Quest 3 and Quest 3S?</summary><p>Yes. Meta Quest Browser supports WebXR, and Meta's browser documentation lists Quest 3 and Quest 3S among the headsets it identifies. How well a given game runs still depends on how its developer built and tested it.</p></details>
+    <details><summary>Can I play browser VR games without a headset?</summary><p>Often, yes. Many WebXR games also run as normal 3D games on a computer or phone, using a mouse, keyboard or touch. Whether a flat mode exists is the developer's choice, so check the game's page.</p></details>
+    <details><summary>Why don't I see an Enter VR button?</summary><p>Usually the page hasn't finished loading, the game has no headset mode, or the browser didn't report WebXR support. Reload the page, make sure the address starts with https, and try it in Meta Quest Browser rather than another app's built-in viewer.</p></details>
+    <details><summary>Do I need to install anything to play WebXR games?</summary><p>No. On Quest you open the game's web address in Meta Quest Browser and tap the game's VR button. Some developers also package their web game as an app for the Meta Horizon Store, but the website version needs no install.</p></details>
+    <details><summary>Is WebXR the same as WebVR?</summary><p>No. WebVR was an older browser API that only handled virtual reality. WebXR is its successor standard and covers both VR and augmented reality, so old WebVR-only pages may not work in current browsers.</p></details>
+    <details><summary>Do WebXR games work on iPhone?</summary><p>Not in headset mode. Can I Use lists Safari on iOS as not supporting the WebXR Device API, so on an iPhone you'll get a game's flat touch-screen version, if it has one.</p></details>
+    <details><summary>Do browser VR games save my progress?</summary><p>It depends on the game. Many save to the browser's own storage on that device, which means clearing site data wipes your progress and it won't follow you to another device. Virtual Reality Adventure saves gems, relics and unlocked worlds in the browser you play on.</p></details>
+  </section>
+
+  <aside class="author" aria-label="About the author"><div class="av" aria-hidden="true">ZW</div><div><p><strong>Zach Wennstedt</strong>, founder of madwackd.ai studio. Zach designs the studio's free browser VR games, built to be playable seated on Meta Quest, PC and phone. <a href="/mission/">Read our mission</a>.</p></div></aside>
+
+  <h2>Keep reading</h2>
+  <div class="related"><a href="/blog/seated-vr-games/">Seated VR games: how to play comfortably from a chair</a><a href="/blog/cost-to-make-a-vr-game/">How much does it cost to make a VR game?</a></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><h2>Play free</h2><ul>
+      <li><a href="/play/">Virtual Reality Adventure</a></li>
+      <li><a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak escape rooms<span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener">Attack of the AI<span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a href="https://anotherdimensionvr.com/" target="_blank" rel="noopener">Another Dimension<span class="sr"> (opens in a new tab)</span></a></li>
+    </ul></div>
+    <div><h2>Studio</h2><ul><li><a href="/mission/">Mission and blueprint</a></li><li><a href="/hire/">Hire us to build your VR game</a></li><li><a href="/blog/">Blog</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+    <div><h2>More worlds</h2><ul><li><a href="https://worldvrmall.com/" rel="nofollow noopener" target="_blank">World VR Mall<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://allofus.one/" rel="nofollow noopener" target="_blank">All of Us VR<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://www.madwackd.ai/" rel="noopener" target="_blank">madwackd.ai studio<span class="sr"> (opens in a new tab)</span></a></li></ul></div>
+  </div>
+  <p style="margin-top:28px">© 2026 Zach Wennstedt · madwackd.ai studio, VR gaming division. Our games are free while in beta.</p>
+</div></footer>
+</body>
+</html>

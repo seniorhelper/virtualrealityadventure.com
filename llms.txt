@@ -1,0 +1,18 @@
+# Virtual Reality Adventure
+
+> The gateway to madwackd.ai studio's free browser VR games (VR gaming division, founded by Zach Wennstedt). Four games, free while in beta, no install: play in the Meta Quest Browser or on a computer.
+
+## Games
+- [Virtual Reality Adventure](https://virtualrealityadventure.com/play/): explore seven 3D worlds with a guide named Coburn; PC and phone, headset mode in early beta.
+- [SeatBreak](https://www.seatbreak.com/): eleven seated VR escape rooms for Meta Quest; hands, controllers or gaze.
+- [Attack of the AI](https://www.attackoftheaivr.com/): a seated space cockpit where kindness wins; VR or mouse and keyboard.
+- [Another Dimension](https://anotherdimensionvr.com/): a reality-shifting puzzle platformer, 20 levels in four worlds.
+
+## Studio
+- [Mission and AI-for-good blueprint](https://virtualrealityadventure.com/mission/): why we design seated-first and kind, plus our concept for a data center that gives back.
+- [Hire us](https://virtualrealityadventure.com/hire/): we build browser VR games and experiences for businesses, events, museums and classrooms.
+
+## Guides
+- [WebXR games: play free VR in the Quest Browser](https://virtualrealityadventure.com/blog/webxr-games-quest-browser/): how browser VR works and how to launch it, step by step.
+- [Seated VR games](https://virtualrealityadventure.com/blog/seated-vr-games/): setting up a headset for a chair, couch or wheelchair, and spotting seated-friendly games.
+- [How much does it cost to make a VR game?](https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/): cost drivers with sourced wage and fee data.

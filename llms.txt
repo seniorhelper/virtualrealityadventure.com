@@ -8,6 +8,9 @@
 - [Attack of the AI](https://www.attackoftheaivr.com/): a seated space cockpit where kindness wins; VR or mouse and keyboard.
 - [Another Dimension](https://anotherdimensionvr.com/): a reality-shifting puzzle platformer, 20 levels in four worlds.
 
+## New project
+- [LookInsideVR](https://www.lookinsidevr.com/): free-while-in-beta WebXR rides inside the human body, a red ant colony, a volcano, a smartphone and a tree. Explore mode or Mission mode (find-it targets, quizzes, badges). Meta Quest Browser, phone or computer; no install.
+
 ## Studio
 - [Mission and AI-for-good blueprint](https://virtualrealityadventure.com/mission/): why we design seated-first and kind, plus our concept for a data center that gives back.
 - [Hire us](https://virtualrealityadventure.com/hire/): we build browser VR games and experiences for businesses, events, museums and classrooms.

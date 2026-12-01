@@ -196,7 +196,23 @@ background-size:520px 520px}
 .faq-home details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
 .faq-home p{color:var(--muted)}
 .more-worlds{display:flex;flex-wrap:wrap;gap:12px}
-@media (prefers-reduced-motion:reduce){.isle picture,.isle .art::after,.mystery,.flow,.stars::after{animation:none}}
+.liv{background:linear-gradient(180deg,#120f35 0%,var(--bg) 100%)}
+.liv .split{grid-template-columns:1fr 1.1fr}
+@media (max-width:900px){.liv .split{grid-template-columns:1fr}}
+.liv-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:999px;font:700 .82rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);background:rgba(255,181,71,.12);border:1px solid color-mix(in srgb,var(--amber) 55%,transparent)}
+.liv-art{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#050817}
+.liv-art img{width:100%;height:auto;animation:float 9s ease-in-out infinite}
+.liv .btn-play{font-size:1.1rem;min-height:56px;padding:14px 26px;margin:6px 0 4px}
+.rides{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.rides a{--c:var(--cyan);display:flex;gap:12px;align-items:flex-start;height:100%;min-height:48px;padding:14px 16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.rides a:hover,.rides a:focus-visible{border-color:var(--c);transform:translateY(-2px);color:var(--text)}
+.rides i{flex:none;width:14px;height:14px;margin-top:6px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+.rides b{display:block;font-family:var(--head)}
+.rides span{display:block;color:var(--muted);font-size:.92rem;line-height:1.45}
+#lookinsidevr{scroll-margin-top:64px}#lookinsidevr:focus{outline:none}
+.liv-teaser{margin:14px 0 0;font-weight:700}
+.liv .soon{margin:18px 0 0;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.isle picture,.isle .art::after,.mystery,.flow,.stars::after,.liv-art img{animation:none}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D97J259274"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D97J259274',{allow_google_signals:false,allow_ad_personalization_signals:false});
@@ -206,7 +222,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  {"@type":"Organization","@id":"https://virtualrealityadventure.com/#org","name":"madwackd.ai studio","alternateName":"madwackd.ai studio VR gaming division","url":"https://virtualrealityadventure.com/","logo":"https://virtualrealityadventure.com/assets/logo-512.png","founder":{"@id":"https://virtualrealityadventure.com/#zach"},"sameAs":["https://www.madwackd.ai/"]},
  {"@type":"Person","@id":"https://virtualrealityadventure.com/#zach","name":"Zach Wennstedt","jobTitle":"Founder and game designer","url":"https://virtualrealityadventure.com/mission/#team","worksFor":{"@id":"https://virtualrealityadventure.com/#org"}},
  {"@type":"WebSite","@id":"https://virtualrealityadventure.com/#website","url":"https://virtualrealityadventure.com/","name":"Virtual Reality Adventure","publisher":{"@id":"https://virtualrealityadventure.com/#org"},"inLanguage":"en"},
- {"@type":"WebPage","@id":"https://virtualrealityadventure.com/#webpage","url":"https://virtualrealityadventure.com/","name":"Free VR Games in Your Browser | Virtual Reality Adventure","isPartOf":{"@id":"https://virtualrealityadventure.com/#website"},"about":{"@id":"https://virtualrealityadventure.com/#org"},"primaryImageOfPage":"https://virtualrealityadventure.com/assets/og.jpg","mainEntity":{"@id":"https://virtualrealityadventure.com/#games"}},
+ {"@type":"WebPage","@id":"https://virtualrealityadventure.com/#webpage","url":"https://virtualrealityadventure.com/","name":"Free VR Games in Your Browser | Virtual Reality Adventure","isPartOf":{"@id":"https://virtualrealityadventure.com/#website"},"about":{"@id":"https://virtualrealityadventure.com/#org"},"primaryImageOfPage":"https://virtualrealityadventure.com/assets/og.jpg","mainEntity":{"@id":"https://virtualrealityadventure.com/#games"},"mentions":{"@type":"WebSite","name":"LookInsideVR","url":"https://www.lookinsidevr.com/","description":"Free-while-in-beta WebXR rides inside the human body, an ant colony, a volcano, a smartphone and a tree."}},
  {"@type":"ItemList","@id":"https://virtualrealityadventure.com/#games","name":"Free browser VR games from madwackd.ai studio","itemListElement":[
   {"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"Virtual Reality Adventure","url":"https://virtualrealityadventure.com/play/","image":"https://virtualrealityadventure.com/assets/islands/adventure.webp","description":"Explore seven 3D worlds with a guide named Coburn, collecting gems and relics. Plays in a desktop or phone browser, with headset mode in early beta.","genre":["Adventure","Exploration"],"gamePlatform":["Web browser","Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}},
   {"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"SeatBreak","url":"https://www.seatbreak.com/","image":"https://virtualrealityadventure.com/assets/islands/seatbreak.webp","description":"Seated VR escape rooms you solve from your chair in the Meta Quest Browser, with bare hands, controllers or gaze.","genre":["Puzzle","Escape room"],"gamePlatform":["Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}},
@@ -243,6 +259,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Nothing to install</li>
       <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Seated-friendly</li>
     </ul>
+    <p class="liv-teaser"><a href="#lookinsidevr">New: free VR rides inside the human body, a volcano and more</a></p>
   </section>
 
   <section id="games" class="wrap" aria-labelledby="games-h" tabindex="-1">
@@ -287,6 +304,33 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
   </section>
 </div>
+
+<section id="lookinsidevr" class="section liv" aria-labelledby="liv-h" tabindex="-1">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">New project · LookInsideVR</p>
+        <p class="liv-badge">Free while in beta</p>
+        <h2 id="liv-h">Ride inside the human body, an ant colony and a volcano.</h2>
+        <p class="lede">LookInsideVR puts you inside things: a bloodstream, a harvester ant nest, a volcano, a smartphone and a tree. Ride in the Meta Quest Browser, on a phone or on a computer. No install and no account.</p>
+        <p>Pick Explore mode for a calm ride, or Mission mode for a learning game: find things by looking at them, answer short quizzes and earn a badge. Switch to "Behind me" to see yourself ride.</p>
+        <a class="btn btn-play" href="https://www.lookinsidevr.com/" target="_blank" rel="noopener" data-game="lookinsidevr">Ride free at LookInsideVR.com <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></a>
+      </div>
+      <figure class="liv-art">
+        <img src="/assets/lookinsidevr-porthole.svg" width="1200" height="630" loading="lazy" decoding="async" alt="A VR headset with two round lenses. One shows red blood cells above a red ant in an underground tunnel. The other shows a glowing lava seam above circuit traces and a chip.">
+      </figure>
+    </div>
+    <h3 class="sr">The five rides</h3>
+    <ul class="rides">
+      <li><a style="--c:#ff5f7a" href="https://www.lookinsidevr.com/human-body/" target="_blank" rel="noopener" data-game="lookinsidevr-human-body"><i aria-hidden="true"></i><div><b>Inside the Human Body</b><span>Ride as a red blood cell to the brain, lungs, liver and kidneys.</span></div><span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a style="--c:#ff7a3d" href="https://www.lookinsidevr.com/inside-an-ant-colony/" target="_blank" rel="noopener" data-game="lookinsidevr-ant-colony"><i aria-hidden="true"></i><div><b>Inside a Red Ant Colony</b><span>Follow a harvester ant down into her underground nest.</span></div><span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a style="--c:#ffb547" href="https://www.lookinsidevr.com/inside-a-volcano/" target="_blank" rel="noopener" data-game="lookinsidevr-volcano"><i aria-hidden="true"></i><div><b>Inside a Volcano</b><span>Rise as magma through the chamber to the eruption.</span></div><span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a style="--c:#3ee6ff" href="https://www.lookinsidevr.com/inside-a-smartphone/" target="_blank" rel="noopener" data-game="lookinsidevr-smartphone"><i aria-hidden="true"></i><div><b>Inside a Smartphone</b><span>Zip across the circuit board, through the chip and onto the screen.</span></div><span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a style="--c:#6be38a" href="https://www.lookinsidevr.com/inside-a-tree/" target="_blank" rel="noopener" data-game="lookinsidevr-tree"><i aria-hidden="true"></i><div><b>Inside a Tree</b><span>Ride a drop of water from the roots up to the leaves.</span></div><span class="sr"> (opens in a new tab)</span></a></li>
+    </ul>
+    <p class="soon">Coming soon: Inside the Old West, Inside the Time of the Dinosaurs and Inside a Blue Whale.</p>
+  </div>
+</section>
 
 <section class="section band" aria-labelledby="mission-h">
   <div class="wrap split">

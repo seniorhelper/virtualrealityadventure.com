@@ -2,16 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Free VR Games in Your Browser | Virtual Reality Adventure</title>
-<meta name="description" content="Four free VR worlds from madwackd.ai studio. No download: play in your browser on Meta Quest, PC or phone. Seated-friendly games, free while in beta.">
+<meta name="description" content="Five free VR games from madwackd.ai studio. No download: play in your browser on Meta Quest, PC or phone. Seated-friendly games, free while in beta.">
 <link rel="canonical" href="https://virtualrealityadventure.com/">
 <meta name="theme-color" content="#070b1a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Virtual Reality Adventure">
-<meta property="og:title" content="Four free VR worlds. No download. Just play.">
+<meta property="og:title" content="Five free VR games. No download. Just play.">
 <meta property="og:description" content="Pick an island and play free in your browser or Meta Quest. A madwackd.ai studio project, free while in beta.">
 <meta property="og:url" content="https://virtualrealityadventure.com/">
 <meta property="og:image" content="https://virtualrealityadventure.com/assets/og.jpg">
@@ -24,16 +24,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
-
+/* virtualrealityadventure.com: shared styles (homepage, inner pages, blog) */
 :root{
---bg:#070b1a; --bg2:#0d1430; --panel:#111a3a; --panel2:#16214a; --line:#26346a;
---text:#eef2ff; --muted:#b4bfe0; --cyan:#3ee6ff; --pink:#ff5fc8; --amber:#ffb547; --violet:#a98bff; --green:#6be38a;
---focus:#ffd24a; --radius:18px; --max:1180px;
---head:"Chakra Petch",system-ui,sans-serif; --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-color-scheme:dark;
+  --bg:#070b1a; --bg2:#0d1430; --panel:#111a3a; --panel2:#16214a; --line:#26346a;
+  --text:#eef2ff; --muted:#b4bfe0; --cyan:#3ee6ff; --pink:#ff5fc8; --amber:#ffb547; --violet:#a98bff; --green:#6be38a;
+  --focus:#ffd24a; --radius:18px; --max:1180px;
+  --head:"Chakra Petch",system-ui,sans-serif; --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
 }
 @media (prefers-color-scheme:light){
-.page-inner{ --bg:#f6f7fc; --bg2:#eef1fb; --panel:#ffffff; --panel2:#f2f4fb; --line:#d7dcef; --text:#141a33; --muted:#46506f; --cyan:#006d85; --pink:#b0127a; --amber:#8a5200; --violet:#5a3fc0; --green:#17703a; --focus:#b35c00; color-scheme:light; }
+  .page-inner{ --bg:#f6f7fc; --bg2:#eef1fb; --panel:#ffffff; --panel2:#f2f4fb; --line:#d7dcef; --text:#141a33; --muted:#46506f; --cyan:#006d85; --pink:#b0127a; --amber:#8a5200; --violet:#5a3fc0; --green:#17703a; --focus:#b35c00; color-scheme:light; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -51,6 +51,8 @@ p{margin:0 0 1.1em}
 .skip{position:absolute;left:-999px;top:8px;background:var(--focus);color:#000;padding:10px 14px;border-radius:8px;z-index:100}
 .skip:focus{left:12px}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
 .top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font:700 1.05rem var(--head);letter-spacing:.04em}
@@ -60,12 +62,16 @@ p{margin:0 0 1.1em}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--text);background:var(--panel)}
 @media (max-width:720px){.nav a.hide-sm{display:none}.top .wrap{gap:8px}.nav a{padding:10px 8px}}
 @media (max-width:560px){.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.nav{flex-wrap:nowrap}}
+
+/* buttons */
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:12px 22px;border-radius:999px;font:700 1rem var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
 .btn-play{background:linear-gradient(135deg,#ffd23f,#ff8a3d);color:#1a0d00;box-shadow:0 8px 26px -8px rgba(255,150,60,.7)}
 .btn-play:hover{color:#1a0d00;transform:translateY(-2px);box-shadow:0 12px 30px -8px rgba(255,150,60,.85)}
 .btn-ghost{border-color:var(--line);color:var(--text);background:var(--panel)}
 .btn-ghost:hover{border-color:var(--cyan)}
 .ext{width:1em;height:1em;flex:none}
+
+/* sections */
 .section{padding:clamp(56px,8vw,104px) 0}
 .eyebrow{font:700 .85rem var(--head);letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:.6em}
 .lede{font-size:1.2rem;color:var(--muted);max-width:62ch}
@@ -73,6 +79,8 @@ p{margin:0 0 1.1em}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .card h3{margin-top:0}
 .pill{display:inline-block;font:700 .78rem var(--body);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+
+/* footer */
 .foot{border-top:1px solid var(--line);padding:48px 0 64px;color:var(--muted);font-size:.95rem}
 .foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
 .foot h2{font-size:1rem;color:var(--text);letter-spacing:.08em;text-transform:uppercase}
@@ -80,6 +88,8 @@ p{margin:0 0 1.1em}
 .foot li{margin:0 0 6px}
 .foot a{color:var(--muted);display:inline-block;padding:4px 0}
 .foot a:hover{color:var(--text)}
+
+/* article */
 .page-inner{background:var(--bg)}
 .crumbs{font-size:.92rem;color:var(--muted);padding-top:28px}
 .crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
@@ -109,6 +119,8 @@ p{margin:0 0 1.1em}
 .faq details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
 .related{display:grid;gap:12px;margin-top:20px}
 .related a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;text-decoration:none;font-weight:700}
+
+/* forms */
 .form{display:grid;gap:16px}
 .form label{font-weight:800;display:block;margin-bottom:6px}
 .form input,.form textarea,.form select{width:100%;font:inherit;color:var(--text);background:var(--bg2);border:2px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
@@ -117,50 +129,139 @@ p{margin:0 0 1.1em}
 .hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
 .form .note{font-size:.9rem;color:var(--muted)}
 .form-status{font-weight:800;min-height:1.5em}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* homepage only (inlined into index.html together with site.css) */
+/* homepage buttons: squared, never pill-shaped */
+.btn{border-radius:10px}
+.pill{border-radius:6px}
+
 .sky{position:relative;isolation:isolate;overflow:hidden;background:
-radial-gradient(60% 50% at 15% 10%,rgba(62,230,255,.16),transparent 70%),
-radial-gradient(55% 45% at 90% 20%,rgba(255,95,200,.16),transparent 70%),
-radial-gradient(70% 60% at 50% 110%,rgba(169,139,255,.22),transparent 70%),
-linear-gradient(180deg,#050817 0%,#0a1130 55%,#120f35 100%)}
-.stars,.stars::after{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:
-radial-gradient(1.5px 1.5px at 8% 14%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 22% 38%,#cfe 50%,transparent 51%),
-radial-gradient(1.6px 1.6px at 36% 8%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 48% 30%,#dde 50%,transparent 51%),
-radial-gradient(1.4px 1.4px at 63% 12%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 77% 36%,#ccf 50%,transparent 51%),
-radial-gradient(1.7px 1.7px at 91% 9%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 13% 62%,#cde 50%,transparent 51%),
-radial-gradient(1.3px 1.3px at 58% 55%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 85% 66%,#fff 50%,transparent 51%),
-radial-gradient(1.2px 1.2px at 31% 82%,#eef 50%,transparent 51%),radial-gradient(1px 1px at 70% 88%,#fff 50%,transparent 51%);
-background-size:520px 520px}
+  radial-gradient(60% 50% at 15% 10%,rgba(62,230,255,.16),transparent 70%),
+  radial-gradient(55% 45% at 90% 20%,rgba(255,95,200,.16),transparent 70%),
+  radial-gradient(70% 60% at 50% 110%,rgba(169,139,255,.22),transparent 70%),
+  linear-gradient(180deg,#050817 0%,#0a1130 55%,#120f35 100%)}
+.stars,.stars::after{position:absolute;inset:0;z-index:-2;pointer-events:none;background-image:
+  radial-gradient(1.5px 1.5px at 8% 14%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 22% 38%,#cfe 50%,transparent 51%),
+  radial-gradient(1.6px 1.6px at 36% 8%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 48% 30%,#dde 50%,transparent 51%),
+  radial-gradient(1.4px 1.4px at 63% 12%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 77% 36%,#ccf 50%,transparent 51%),
+  radial-gradient(1.7px 1.7px at 91% 9%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 13% 62%,#cde 50%,transparent 51%),
+  radial-gradient(1.3px 1.3px at 58% 55%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 85% 66%,#fff 50%,transparent 51%),
+  radial-gradient(1.2px 1.2px at 31% 82%,#eef 50%,transparent 51%),radial-gradient(1px 1px at 70% 88%,#fff 50%,transparent 51%);
+  background-size:520px 520px}
 .stars::after{content:"";background-size:330px 330px;opacity:.55;animation:twinkle 5s ease-in-out infinite alternate}
 @keyframes twinkle{to{opacity:.12}}
-.hero{padding:clamp(40px,7vw,88px) 0 24px;text-align:center}
-.hero h1{max-width:18ch;margin:0 auto .35em;background:linear-gradient(100deg,#fff 0%,#dff8ff 40%,#ffc6ec 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lede{margin:0 auto 1.6em;max-width:60ch}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 8px;padding:0;list-style:none}
-.trust li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(17,26,58,.7);border:1px solid var(--line);font-weight:700;font-size:.95rem}
-.trust svg{width:18px;height:18px;color:var(--green)}
+
+/* hero fx: pure CSS layers behind the text; home-fx.js only adds parallax + pausing */
+.fx{position:absolute;left:0;right:0;top:0;height:min(100svh,920px);z-index:-1;overflow:hidden;pointer-events:none;
+  -webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent);--px:0;--py:0;--sy:0}
+.fx-l{position:absolute;inset:0;will-change:translate}
+.sf1{translate:calc(var(--px) * -6px) calc(var(--py) * -6px + var(--sy) * .15px)}
+.sf2{translate:calc(var(--px) * -14px) calc(var(--py) * -12px + var(--sy) * .3px)}
+.sf3{translate:calc(var(--px) * -26px) calc(var(--py) * -20px + var(--sy) * .5px)}
+.sf i{position:absolute;left:0;right:0;bottom:0;display:block;will-change:transform;animation:drift linear infinite}
+.sf1 i{top:-240px;background-size:240px 240px;opacity:.55;animation-duration:110s;background-image:
+  radial-gradient(1px 1px at 10% 20%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 40% 70%,#bfe 50%,transparent 51%),
+  radial-gradient(1px 1px at 70% 35%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 88% 82%,#dcf 50%,transparent 51%),
+  radial-gradient(1px 1px at 25% 90%,#fff 50%,transparent 51%)}
+.sf2 i{top:-380px;background-size:380px 380px;opacity:.75;animation-duration:70s;background-image:
+  radial-gradient(1.6px 1.6px at 15% 30%,#fff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 62% 12%,#9ff3ff 50%,transparent 51%),
+  radial-gradient(1.6px 1.6px at 80% 60%,#fff 50%,transparent 51%),radial-gradient(1.3px 1.3px at 35% 78%,#ffc6ec 50%,transparent 51%)}
+.sf3 i{top:-620px;background-size:620px 620px;animation-duration:42s;background-image:
+  radial-gradient(2.4px 2.4px at 20% 40%,#fff 45%,rgba(62,230,255,.4) 60%,transparent 70%),
+  radial-gradient(2.2px 2.2px at 75% 22%,#fff 45%,rgba(255,95,200,.4) 60%,transparent 70%),
+  radial-gradient(2px 2px at 55% 85%,#fff 45%,rgba(169,139,255,.4) 60%,transparent 70%)}
+.sf1 i{animation-name:drift1}.sf2 i{animation-name:drift2}.sf3 i{animation-name:drift3}
+@keyframes drift1{to{transform:translate3d(0,240px,0)}}
+@keyframes drift2{to{transform:translate3d(0,380px,0)}}
+@keyframes drift3{to{transform:translate3d(0,620px,0)}}
+
+/* the portal: neon rings flying toward you (slow, smooth opacity, no flashing) */
+.portal{translate:calc(var(--px) * 18px) calc(var(--py) * 14px + var(--sy) * -.2px)}
+.portal>span{position:absolute;left:50%;top:44%;width:min(70vw,560px);aspect-ratio:1;border-radius:50%;pointer-events:none}
+.ring{border:2px solid var(--rc,#3ee6ff);box-shadow:0 0 22px -2px var(--rc,#3ee6ff),inset 0 0 22px -2px var(--rc,#3ee6ff);
+  opacity:0;transform:translate(-50%,-50%) scale(.12);animation:warp 12s linear infinite;will-change:transform,opacity}
+.ring.r2{--rc:#ff5fc8;animation-delay:-3s}
+.ring.r3{--rc:#a98bff;animation-delay:-6s}
+.ring.r4{--rc:#ffb547;animation-delay:-9s}
+@keyframes warp{0%{transform:translate(-50%,-50%) scale(.12);opacity:0}15%{opacity:.5}70%{opacity:.4}100%{transform:translate(-50%,-50%) scale(1.9);opacity:0}}
+.swirl{transform:translate(-50%,-50%) scale(.55);opacity:.55;
+  background:conic-gradient(from 0deg,rgba(62,230,255,0),rgba(62,230,255,.9),rgba(255,95,200,0) 35%,rgba(255,95,200,.85) 55%,rgba(169,139,255,0) 75%,rgba(62,230,255,0));
+  -webkit-mask:radial-gradient(closest-side,transparent 78%,#000 80%,#000 86%,transparent 88%);mask:radial-gradient(closest-side,transparent 78%,#000 80%,#000 86%,transparent 88%);
+  animation:spin 26s linear infinite;will-change:transform}
+@keyframes spin{to{transform:translate(-50%,-50%) scale(.55) rotate(1turn)}}
+.core{transform:translate(-50%,-50%) scale(.6);background:radial-gradient(closest-side,rgba(120,90,255,.35),rgba(62,230,255,.12) 55%,transparent 72%)}
+
+/* hero */
+.hero{position:relative;padding:clamp(36px,7vw,92px) 0 28px;text-align:center}
+.hero::before{content:"";position:absolute;left:50%;top:48%;width:min(980px,120%);height:80%;transform:translate(-50%,-50%);z-index:-1;
+  background:radial-gradient(closest-side,rgba(5,8,23,.72),rgba(5,8,23,.35) 60%,transparent);pointer-events:none}
+.hero h1{max-width:16ch;margin:0 auto .3em;color:#fff;font-size:clamp(2.3rem,6.2vw,4.6rem);line-height:1.06;text-shadow:0 2px 24px rgba(5,8,23,.8)}
+.hero h1 .w{display:inline-block;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .w2{animation-delay:.12s}.hero h1 .w3{animation-delay:.24s}
+.hero h1 .kw{background:linear-gradient(100deg,#7af0ff 0%,#dff8ff 45%,#ffb3e6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 16px rgba(62,230,255,.35))}
+@keyframes rise{from{transform:translateY(.32em)}to{transform:none}}
+.hero .line{font-size:clamp(1.05rem,2.2vw,1.3rem);color:#dbe3ff;margin:0 auto 1.4em;max-width:46ch;font-weight:700}
+.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 0 18px}
+.hero-ctas .btn{min-height:54px;padding:14px 26px;font-size:1.08rem}
+.btn-neon{background:rgba(7,11,26,.72);color:#eef2ff;border-color:#3ee6ff;box-shadow:0 0 0 1px rgba(62,230,255,.25),0 0 22px -6px rgba(62,230,255,.8)}
+.btn-neon:hover{color:#fff;transform:translateY(-2px);box-shadow:0 0 0 1px rgba(62,230,255,.4),0 0 28px -4px rgba(62,230,255,.95)}
+@media (max-width:480px){.hero-ctas .btn{width:100%;max-width:340px;justify-content:center}}
+.liv-teaser{margin:6px 0 0;font-weight:700;font-size:.98rem}
 #games:focus{outline:none}
-.isles{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,26px);padding:28px 0 clamp(56px,8vw,96px)}
-@media (max-width:1060px){.isles{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.isles{grid-template-columns:1fr}}
-.isle{--c:var(--cyan);position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--text);border-radius:24px;padding:18px 18px 22px;background:linear-gradient(180deg,rgba(17,26,58,0),rgba(17,26,58,.78) 55%);border:1px solid transparent;transition:border-color .25s ease,transform .25s ease}
-.isle:hover,.isle:focus-visible{border-color:color-mix(in srgb,var(--c) 60%,transparent);transform:translateY(-4px);color:var(--text)}
+
+/* the archipelago */
+.isles{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,2vw,26px);padding:28px 0 18px}
+.isle{--c:var(--cyan);flex:1 1 300px;max-width:360px;position:relative;display:flex;flex-direction:column;color:var(--text);border-radius:16px;padding:18px 18px 22px;background:linear-gradient(180deg,rgba(17,26,58,0),rgba(17,26,58,.78) 55%);border:1px solid transparent;transition:border-color .25s ease,transform .25s ease}
+@media (max-width:560px){.isle{max-width:none}}
+.isle:hover,.isle:focus-within{border-color:color-mix(in srgb,var(--c) 60%,transparent);transform:translateY(-4px)}
 .isle .art{position:relative;aspect-ratio:1/1.02;display:grid;place-items:center}
 .isle .art::before{content:"";position:absolute;inset:14% 10% 22%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 55%,transparent),transparent);filter:blur(18px);opacity:.75;transition:opacity .3s}
-.isle:hover .art::before,.isle:focus-visible .art::before{opacity:1}
+.isle:hover .art::before,.isle:focus-within .art::before{opacity:1}
 .isle .art::after{content:"";position:absolute;left:22%;right:22%;bottom:4%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);animation:shadow 7s ease-in-out infinite;animation-delay:var(--d,0s)}
-.isle picture{position:relative;z-index:1;width:88%;animation:float 7s ease-in-out infinite;animation-delay:var(--d,0s);filter:drop-shadow(0 18px 24px rgba(0,0,0,.45));transition:scale .3s ease}
-.isle:hover picture,.isle:focus-visible picture{scale:1.04}
+.isle picture,.isle .art>svg{position:relative;z-index:1;width:88%;animation:float 7s ease-in-out infinite;animation-delay:var(--d,0s);filter:drop-shadow(0 18px 24px rgba(0,0,0,.45));transition:scale .3s ease}
+.isle:hover picture,.isle:hover .art>svg{scale:1.04}
 .isle img{width:100%;height:auto}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-14px) rotate(.6deg)}}
 @keyframes shadow{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.82);opacity:.55}}
 .isle .tag{align-self:flex-start;margin-bottom:8px;color:var(--c);border-color:color-mix(in srgb,var(--c) 45%,transparent)}
 .isle h3{font-size:1.45rem;margin:4px 0 6px}
+.isle-link{color:var(--text);text-decoration:none}
+.isle-link::after{content:"";position:absolute;inset:0;z-index:2;border-radius:16px}
+.isle-link:hover{color:var(--text)}
+.isle-link:focus-visible{outline:none}
+.isle-link:focus-visible::after{outline:3px solid var(--focus);outline-offset:2px}
 .isle p{color:var(--muted);margin:0 0 14px;font-size:1rem;line-height:1.55}
 .isle .plat{font-size:.9rem;margin:0 0 16px}
-.isle .go{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:999px;font-weight:800;background:linear-gradient(135deg,#ffd23f,#ff8a3d);color:#1a0d00}
-.isle:hover .go,.isle:focus-visible .go{box-shadow:0 10px 26px -8px rgba(255,150,60,.85)}
-.beta{position:absolute;top:14px;right:14px;z-index:2;font:700 .72rem var(--head);letter-spacing:.14em;padding:5px 9px;border-radius:8px;background:rgba(7,11,26,.8);border:1px solid var(--line);color:var(--amber)}
+.isle-acts{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.isle .go{position:relative;z-index:3;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:800;text-decoration:none;background:linear-gradient(135deg,#ffd23f,#ff8a3d);color:#1a0d00}
+.isle .go:hover{color:#1a0d00;box-shadow:0 10px 26px -8px rgba(255,150,60,.85)}
+.isle .more{font-weight:800;color:var(--c)}
+.beta{position:absolute;top:14px;right:14px;z-index:3;pointer-events:none;font:700 .72rem var(--head);letter-spacing:.14em;padding:5px 9px;border-radius:8px;background:rgba(7,11,26,.8);border:1px solid var(--line);color:var(--amber)}
+.isles-more{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:0 0 clamp(56px,8vw,96px)}
+
+/* all-access pass */
+.pass{background:linear-gradient(180deg,#120f35 0%,#0b1233 100%);border-top:1px solid var(--line)}
+.pass .split{align-items:start}
+.soon-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:8px;font:700 .82rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);background:rgba(255,181,71,.12);border:1px solid color-mix(in srgb,var(--amber) 55%,transparent)}
+.count{margin:22px 0 10px}
+.count-label{font:700 .9rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin:0 0 10px}
+.count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:460px;margin:0;padding:0;list-style:none}
+.count-grid li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
+.count-grid b{display:block;font:700 clamp(1.6rem,4vw,2.3rem)/1.1 var(--head);color:#fff;font-variant-numeric:tabular-nums}
+.count-grid span{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.count-after{color:var(--muted);margin:12px 0 18px;max-width:52ch}
+.pass-form h3{margin-top:0}
+.pass-form .check{display:flex;gap:12px;align-items:flex-start;font-weight:700}
+.pass-form .check input{width:24px;height:24px;min-height:0;flex:none;margin:2px 0 0;accent-color:#3ee6ff}
+.pass-form .check label{margin:0}
+.pass-form .opt{font-weight:400;color:var(--muted)}
+.pass-form .btn{justify-content:center}
+.form-status.ok{color:var(--green)}
+.form-status.err{color:#ffb3b3}
+.form-status a{color:var(--cyan)}
+
+/* sections */
 .band{background:linear-gradient(180deg,var(--bg) 0%,#0b1233 100%)}
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
 @media (max-width:900px){.split{grid-template-columns:1fr}}
@@ -196,23 +297,30 @@ background-size:520px 520px}
 .faq-home details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
 .faq-home p{color:var(--muted)}
 .more-worlds{display:flex;flex-wrap:wrap;gap:12px}
-.liv{background:linear-gradient(180deg,#120f35 0%,var(--bg) 100%)}
+.liv{background:linear-gradient(180deg,#0b1233 0%,var(--bg) 100%)}
 .liv .split{grid-template-columns:1fr 1.1fr}
 @media (max-width:900px){.liv .split{grid-template-columns:1fr}}
-.liv-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:999px;font:700 .82rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);background:rgba(255,181,71,.12);border:1px solid color-mix(in srgb,var(--amber) 55%,transparent)}
+.liv-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border-radius:8px;font:700 .82rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);background:rgba(255,181,71,.12);border:1px solid color-mix(in srgb,var(--amber) 55%,transparent)}
 .liv-art{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#050817}
 .liv-art img{width:100%;height:auto;animation:float 9s ease-in-out infinite}
-.liv .btn-play{font-size:1.1rem;min-height:56px;padding:14px 26px;margin:6px 0 4px}
+.liv .btn-play{font-size:1.1rem;min-height:56px;padding:14px 26px}
+.liv .acts{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 4px}
 .rides{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 .rides a{--c:var(--cyan);display:flex;gap:12px;align-items:flex-start;height:100%;min-height:48px;padding:14px 16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
 .rides a:hover,.rides a:focus-visible{border-color:var(--c);transform:translateY(-2px);color:var(--text)}
 .rides i{flex:none;width:14px;height:14px;margin-top:6px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
 .rides b{display:block;font-family:var(--head)}
 .rides span{display:block;color:var(--muted);font-size:.92rem;line-height:1.45}
-#lookinsidevr{scroll-margin-top:64px}#lookinsidevr:focus{outline:none}
-.liv-teaser{margin:14px 0 0;font-weight:700}
+#lookinsidevr,#pass{scroll-margin-top:64px}#lookinsidevr:focus,#pass:focus{outline:none}
 .liv .soon{margin:18px 0 0;color:var(--muted);font-size:.95rem}
-@media (prefers-reduced-motion:reduce){.isle picture,.isle .art::after,.mystery,.flow,.stars::after,.liv-art img{animation:none}}
+
+/* pause everything in the hero when it is offscreen or the tab is hidden (set by home-fx.js) */
+.fx-paused .fx *,.fx-paused .stars::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  .isle picture,.isle .art>svg,.isle .art::after,.mystery,.flow,.stars::after,.liv-art img,.sf i,.ring,.swirl,.hero h1 .w{animation:none}
+  .ring{opacity:.28}.ring.r1{transform:translate(-50%,-50%) scale(.45)}.ring.r2{transform:translate(-50%,-50%) scale(.75)}.ring.r3{transform:translate(-50%,-50%) scale(1.05)}.ring.r4{transform:translate(-50%,-50%) scale(1.4)}
+  .fx-l{translate:none!important}
+}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D97J259274"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D97J259274',{allow_google_signals:false,allow_ad_personalization_signals:false});
@@ -222,21 +330,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  {"@type":"Organization","@id":"https://virtualrealityadventure.com/#org","name":"madwackd.ai studio","alternateName":"madwackd.ai studio VR gaming division","url":"https://virtualrealityadventure.com/","logo":"https://virtualrealityadventure.com/assets/logo-512.png","founder":{"@id":"https://virtualrealityadventure.com/#zach"},"sameAs":["https://www.madwackd.ai/"]},
  {"@type":"Person","@id":"https://virtualrealityadventure.com/#zach","name":"Zach Wennstedt","jobTitle":"Founder and game designer","url":"https://virtualrealityadventure.com/mission/#team","worksFor":{"@id":"https://virtualrealityadventure.com/#org"}},
  {"@type":"WebSite","@id":"https://virtualrealityadventure.com/#website","url":"https://virtualrealityadventure.com/","name":"Virtual Reality Adventure","publisher":{"@id":"https://virtualrealityadventure.com/#org"},"inLanguage":"en"},
- {"@type":"WebPage","@id":"https://virtualrealityadventure.com/#webpage","url":"https://virtualrealityadventure.com/","name":"Free VR Games in Your Browser | Virtual Reality Adventure","isPartOf":{"@id":"https://virtualrealityadventure.com/#website"},"about":{"@id":"https://virtualrealityadventure.com/#org"},"primaryImageOfPage":"https://virtualrealityadventure.com/assets/og.jpg","mainEntity":{"@id":"https://virtualrealityadventure.com/#games"},"mentions":{"@type":"WebSite","name":"LookInsideVR","url":"https://www.lookinsidevr.com/","description":"Free-while-in-beta WebXR rides inside the human body, an ant colony, a volcano, a smartphone and a tree."}},
- {"@type":"ItemList","@id":"https://virtualrealityadventure.com/#games","name":"Free browser VR games from madwackd.ai studio","itemListElement":[
-  {"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"Virtual Reality Adventure","url":"https://virtualrealityadventure.com/play/","image":"https://virtualrealityadventure.com/assets/islands/adventure.webp","description":"Explore seven 3D worlds with a guide named Coburn, collecting gems and relics. Plays in a desktop or phone browser, with headset mode in early beta.","genre":["Adventure","Exploration"],"gamePlatform":["Web browser","Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}},
-  {"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"SeatBreak","url":"https://www.seatbreak.com/","image":"https://virtualrealityadventure.com/assets/islands/seatbreak.webp","description":"Seated VR escape rooms you solve from your chair in the Meta Quest Browser, with bare hands, controllers or gaze.","genre":["Puzzle","Escape room"],"gamePlatform":["Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}},
-  {"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"Attack of the AI","url":"https://www.attackoftheaivr.com/","image":"https://virtualrealityadventure.com/assets/islands/attack-of-the-ai.webp","description":"A seated space-cockpit game where kindness wins: reboot rogue machines into friends. Plays in VR or on a screen with mouse and keyboard.","genre":["Space","Action"],"gamePlatform":["Web browser","Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}},
-  {"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Another Dimension","url":"https://anotherdimensionvr.com/","image":"https://virtualrealityadventure.com/assets/islands/another-dimension.webp","description":"A puzzle platformer where you shift between two realities, even mid-air, across 20 levels in four worlds. Plays on desktop, phone and Meta Quest.","genre":["Puzzle","Platformer"],"gamePlatform":["Web browser","Meta Quest Browser"],"applicationCategory":"GameApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://virtualrealityadventure.com/#org"}}}
- ]},
- {"@type":"FAQPage","@id":"https://virtualrealityadventure.com/#faq","mainEntity":[
-  {"@type":"Question","name":"Are these VR games really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All four games are free to play while they are in beta. If we ever add paid extras, we will say so clearly first. The games you can play today will not be locked behind a paywall without notice."}},
-  {"@type":"Question","name":"Do I need a VR headset to play?","acceptedAnswer":{"@type":"Answer","text":"Not for most of them. Virtual Reality Adventure, Attack of the AI and Another Dimension play in a normal computer browser, and some on phones too. SeatBreak is made for a headset, so you will want a Meta Quest for that one."}},
-  {"@type":"Question","name":"Do I have to download or install anything?","acceptedAnswer":{"@type":"Answer","text":"No. Each game runs in your web browser. On a Meta Quest, open the game's link in the Quest Browser and press the Enter VR button."}},
-  {"@type":"Question","name":"Can I play sitting down?","acceptedAnswer":{"@type":"Answer","text":"Yes. SeatBreak and Attack of the AI are designed to be played seated, in a chair or recliner. Our guide to seated VR explains how to set up your headset for sitting."}},
-  {"@type":"Question","name":"Who makes these games?","acceptedAnswer":{"@type":"Answer","text":"They are made by madwackd.ai studio's VR gaming division, founded by Zach Wennstedt. Our goal is to leave your mind a little better than we found it."}},
-  {"@type":"Question","name":"Can you build a VR game for my business?","acceptedAnswer":{"@type":"Answer","text":"Yes. We are for hire. Tell us about your idea on our Hire us page and we will reply with honest next steps."}}
- ]}
+ {"@type":"WebPage","@id":"https://virtualrealityadventure.com/#webpage","url":"https://virtualrealityadventure.com/","name":"Free VR Games in Your Browser | Virtual Reality Adventure","isPartOf":{"@id":"https://virtualrealityadventure.com/#website"},"about":{"@id":"https://virtualrealityadventure.com/#org"},"primaryImageOfPage":"https://virtualrealityadventure.com/assets/og.jpg","mainEntity":{"@id":"https://virtualrealityadventure.com/#games"},"mentions":{"@type":"WebSite","name":"LookInsideVR","url":"https://www.lookinsidevr.com/","description":"Free-while-in-beta WebXR rides inside the human body, an ant colony, a volcano, a smartphone and a tree.","subjectOf":{"@type":"WebPage","url":"https://virtualrealityadventure.com/games/lookinsidevr/"}}},
+ {"@type": "ItemList", "@id": "https://virtualrealityadventure.com/#games", "name": "Free browser VR games from madwackd.ai studio", "numberOfItems": 5, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "VideoGame", "name": "Virtual Reality Adventure", "url": "https://virtualrealityadventure.com/games/virtual-reality-adventure/", "description": "Explore seven 3D worlds with a guide named Coburn, collecting gems and relics. Plays in a desktop or phone browser, with headset mode in early beta.", "genre": ["Adventure", "Exploration"], "gamePlatform": ["Web browser", "Meta Quest Browser"], "applicationCategory": "GameApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free while in beta"}, "publisher": {"@id": "https://virtualrealityadventure.com/#org"}, "image": "https://virtualrealityadventure.com/assets/islands/adventure.webp", "potentialAction": {"@type": "PlayAction", "target": "https://virtualrealityadventure.com/play/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "VideoGame", "name": "SeatBreak", "url": "https://virtualrealityadventure.com/games/seatbreak/", "description": "Seated VR escape rooms you solve from your chair in the Meta Quest Browser, with bare hands, controllers or gaze.", "genre": ["Puzzle", "Escape room"], "gamePlatform": ["Meta Quest Browser"], "applicationCategory": "GameApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free while in beta"}, "publisher": {"@id": "https://virtualrealityadventure.com/#org"}, "image": "https://virtualrealityadventure.com/assets/islands/seatbreak.webp", "sameAs": "https://www.seatbreak.com/"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "VideoGame", "name": "Attack of the AI", "url": "https://virtualrealityadventure.com/games/attack-of-the-ai/", "description": "A seated space-cockpit game where kindness wins: reboot rogue machines into friends. Plays in VR or on a screen with mouse and keyboard.", "genre": ["Space", "Action"], "gamePlatform": ["Web browser", "Meta Quest Browser"], "applicationCategory": "GameApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free while in beta"}, "publisher": {"@id": "https://virtualrealityadventure.com/#org"}, "image": "https://virtualrealityadventure.com/assets/islands/attack-of-the-ai.webp", "sameAs": "https://www.attackoftheaivr.com/"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "VideoGame", "name": "Another Dimension", "url": "https://virtualrealityadventure.com/games/another-dimension/", "description": "A puzzle platformer where you shift between two realities, even mid-air, across 20 levels in four worlds. Plays on desktop, phone and Meta Quest.", "genre": ["Puzzle", "Platformer"], "gamePlatform": ["Web browser", "Meta Quest Browser"], "applicationCategory": "GameApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free while in beta"}, "publisher": {"@id": "https://virtualrealityadventure.com/#org"}, "image": "https://virtualrealityadventure.com/assets/islands/another-dimension.webp", "sameAs": "https://anotherdimensionvr.com/"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "VideoGame", "name": "Lap Planet", "url": "https://virtualrealityadventure.com/games/lap-planet/", "description": "A VR game about a small living planet you play with on a table: poke volcanoes, push tornadoes, fold paper planes, grow a garden and find constellations. Sit at a table and play with your hands; desktop preview with a mouse. Rated 10+, with badges and ranks.", "genre": ["Simulation", "Family"], "gamePlatform": ["VR headset with hand tracking", "Web browser (desktop preview)"], "applicationCategory": "GameApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free while in beta"}, "publisher": {"@id": "https://virtualrealityadventure.com/#org"}, "sameAs": "https://playlapplanet.com/", "contentRating": "10+", "typicalAgeRange": "10-"}}]},
+ {"@type": "FAQPage", "@id": "https://virtualrealityadventure.com/#faq", "mainEntity": [{"@type": "Question", "name": "Are these VR games really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for now. All five games are free to play during the beta. The free beta ends on January 1, 2027 (Mountain Time). After that, the games move behind the All-Access Pass. The pass is not on sale yet and has no price yet. Join the waitlist and we will send one email when it opens."}}, {"@type": "Question", "name": "What is the All-Access Pass?", "acceptedAnswer": {"@type": "Answer", "text": "It is the planned way to keep playing every game after the free beta ends on January 1, 2027. It is coming soon and is not on sale yet. Join the waitlist on this page and we will send one email when the pass launches."}}, {"@type": "Question", "name": "Do I need a VR headset to play?", "acceptedAnswer": {"@type": "Answer", "text": "Not for most of them. Virtual Reality Adventure, Attack of the AI and Another Dimension play in a normal computer browser, and some on phones too. Lap Planet has a desktop preview you can try with a mouse, but it is made to be played with your hands in VR. SeatBreak is made for a headset, so you will want a Meta Quest for that one."}}, {"@type": "Question", "name": "Do I have to download or install anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each game runs in your web browser. On a Meta Quest, open the game's link in the Quest Browser and press the Enter VR button."}}, {"@type": "Question", "name": "Can I play sitting down?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. SeatBreak and Attack of the AI are designed to be played seated, in a chair or recliner, and Lap Planet is played sitting at a table. Our guide to seated VR explains how to set up your headset for sitting."}}, {"@type": "Question", "name": "Who makes these games?", "acceptedAnswer": {"@type": "Answer", "text": "They are made by madwackd.ai studio's VR gaming division, founded by Zach Wennstedt. Our goal is to leave your mind a little better than we found it."}}, {"@type": "Question", "name": "Can you build a VR game for my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We are for hire. Tell us about your idea on our Hire us page and we will reply with honest next steps."}}]}
 ]}
 </script>
 </head>
@@ -244,66 +340,147 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <a class="skip" href="#games">Skip to the games</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="Virtual Reality Adventure home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#ff5fc8"/></linearGradient></defs><ellipse cx="32" cy="24" rx="24" ry="8" fill="url(#lg)"/><path d="M10 25 L32 58 L54 25 Z" fill="#3b2f6e"/><path d="M20 25 L32 46 L44 25Z" fill="#5a4aa0"/></svg><span>Virtual Reality Adventure</span></a>
-  <nav class="nav" aria-label="Main"><a href="#games">Games</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/">Blog</a><a href="/hire/">Hire us</a></nav>
+  <nav class="nav" aria-label="Main"><a href="#games">Games</a><a href="#pass">Pass</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/">Blog</a><a href="/hire/">Hire us</a></nav>
 </div></header>
 
 <main id="main">
 <div class="sky">
   <div class="stars" aria-hidden="true"></div>
+  <div class="fx" aria-hidden="true">
+    <div class="fx-l sf sf1"><i></i></div>
+    <div class="fx-l sf sf2"><i></i></div>
+    <div class="fx-l portal"><span class="core"></span><span class="swirl"></span><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="ring r4"></span></div>
+    <div class="fx-l sf sf3"><i></i></div>
+  </div>
   <section class="hero wrap" aria-labelledby="hero-h">
     <p class="eyebrow">madwackd.ai studio · VR gaming division</p>
-    <h1 id="hero-h">Four free VR worlds. No download. Just play.</h1>
-    <p class="lede">Pick an island and step in. Our games run right in your browser on a Meta Quest, a computer or (for most) a phone. They're free while in beta, and built so you can play sitting down.</p>
-    <ul class="trust" aria-label="What you get">
-      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Free while in beta</li>
-      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Nothing to install</li>
-      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Seated-friendly</li>
-    </ul>
+    <h1 id="hero-h"><span class="w w1 kw">Five free VR games.</span> <span class="w w2">No download.</span> <span class="w w3">Just play.</span></h1>
+    <p class="line">Play in your browser on Meta Quest, PC or phone.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-play" href="#games">Play free</a>
+      <a class="btn btn-neon" href="#pass">Join the pass waitlist</a>
+    </div>
     <p class="liv-teaser"><a href="#lookinsidevr">New: free VR rides inside the human body, a volcano and more</a></p>
   </section>
 
   <section id="games" class="wrap" aria-labelledby="games-h" tabindex="-1">
     <h2 id="games-h" class="sr">Choose a game</h2>
     <div class="isles">
-      <a class="isle" style="--c:#7ee07a;--d:0s" href="/play/" target="_blank" rel="noopener" data-game="adventure">
+      <article class="isle" style="--c:#7ee07a;--d:0s">
         <span class="beta">BETA</span>
-        <div class="art"><picture><source srcset="/assets/islands/adventure-400.avif 400w, /assets/islands/adventure.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" type="image/avif"><img src="/assets/islands/adventure.webp" srcset="/assets/islands/adventure-400.webp 400w, /assets/islands/adventure.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" width="760" height="866" alt="A floating forest island with pine trees, an orange tent, a glowing campfire and a waterfall spilling off the edge" fetchpriority="high"></picture></div>
+        <div class="art"><picture><source srcset="/assets/islands/adventure-400.avif 400w, /assets/islands/adventure.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img src="/assets/islands/adventure.webp" srcset="/assets/islands/adventure-400.webp 400w, /assets/islands/adventure.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="866" alt="Virtual Reality Adventure game art: a floating forest island with pine trees, an orange tent, a glowing campfire and a waterfall spilling off the edge" fetchpriority="high"></picture></div>
         <span class="pill tag">Adventure · Explore</span>
-        <h3>Virtual Reality Adventure</h3>
+        <h3><a class="isle-link" href="/games/virtual-reality-adventure/" data-game="adventure">Virtual Reality Adventure</a></h3>
         <p>Camp out with Coburn, your guide, and explore seven giant 3D worlds full of gems and hidden relics.</p>
         <p class="plat">PC and phone · Meta Quest mode in early beta</p>
-        <span class="go">Play free <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></span>
-      </a>
-      <a class="isle" style="--c:#b48cff;--d:-1.8s" href="https://www.seatbreak.com/" target="_blank" rel="noopener" data-game="seatbreak">
+        <div class="isle-acts"><a class="go" href="/play/" target="_blank" rel="noopener" data-game="adventure-play">Play now <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> Virtual Reality Adventure (opens in a new tab)</span></a><span class="more" aria-hidden="true">Details →</span></div>
+      </article>
+      <article class="isle" style="--c:#b48cff;--d:-1.8s">
         <span class="beta">BETA</span>
-        <div class="art"><picture><source srcset="/assets/islands/seatbreak-400.avif 400w, /assets/islands/seatbreak.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/seatbreak.webp" srcset="/assets/islands/seatbreak-400.webp 400w, /assets/islands/seatbreak.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" width="760" height="806" alt="A mossy floating island with a glowing stone doorway, a red armchair facing it and puzzle cubes hovering in the air"></picture></div>
+        <div class="art"><picture><source srcset="/assets/islands/seatbreak-400.avif 400w, /assets/islands/seatbreak.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/seatbreak.webp" srcset="/assets/islands/seatbreak-400.webp 400w, /assets/islands/seatbreak.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="806" alt="SeatBreak game art: a mossy floating island with a glowing stone doorway, a red armchair facing it and puzzle cubes hovering in the air"></picture></div>
         <span class="pill tag">Escape rooms · Seated</span>
-        <h3>SeatBreak</h3>
+        <h3><a class="isle-link" href="/games/seatbreak/" data-game="seatbreak">SeatBreak</a></h3>
         <p>Eleven escape rooms you solve from your chair. Use bare hands, controllers or just your gaze.</p>
         <p class="plat">Made for Meta Quest · chair, recliner or tabletop</p>
-        <span class="go">Play free <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></span>
-      </a>
-      <a class="isle" style="--c:#3ee6ff;--d:-3.6s" href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener" data-game="attack-of-the-ai">
+        <div class="isle-acts"><a class="go" href="https://www.seatbreak.com/" target="_blank" rel="noopener" data-game="seatbreak-play">Play now <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> SeatBreak (opens in a new tab)</span></a><span class="more" aria-hidden="true">Details →</span></div>
+      </article>
+      <article class="isle" style="--c:#3ee6ff;--d:-3.6s">
         <span class="beta">BETA</span>
-        <div class="art"><picture><source srcset="/assets/islands/attack-of-the-ai-400.avif 400w, /assets/islands/attack-of-the-ai.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/attack-of-the-ai.webp" srcset="/assets/islands/attack-of-the-ai-400.webp 400w, /assets/islands/attack-of-the-ai.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" width="760" height="734" alt="A moon-grey floating island with a spaceship on a glowing landing pad and a small friendly yellow robot"></picture></div>
+        <div class="art"><picture><source srcset="/assets/islands/attack-of-the-ai-400.avif 400w, /assets/islands/attack-of-the-ai.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/attack-of-the-ai.webp" srcset="/assets/islands/attack-of-the-ai-400.webp 400w, /assets/islands/attack-of-the-ai.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="734" alt="Attack of the AI game art: a moon-grey floating island with a spaceship on a glowing landing pad and a small friendly yellow robot"></picture></div>
         <span class="pill tag">Space · Kindness wins</span>
-        <h3>Attack of the AI</h3>
+        <h3><a class="isle-link" href="/games/attack-of-the-ai/" data-game="attack-of-the-ai">Attack of the AI</a></h3>
         <p>Fly a seated space cockpit and win by turning rogue machines into friends. Nobody dies in this game.</p>
         <p class="plat">Meta Quest or screen with mouse and keyboard</p>
-        <span class="go">Play free <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></span>
-      </a>
-      <a class="isle" style="--c:#ff5fc8;--d:-5.4s" href="https://anotherdimensionvr.com/" target="_blank" rel="noopener" data-game="another-dimension">
+        <div class="isle-acts"><a class="go" href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener" data-game="attack-of-the-ai-play">Play now <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> Attack of the AI (opens in a new tab)</span></a><span class="more" aria-hidden="true">Details →</span></div>
+      </article>
+      <article class="isle" style="--c:#ff5fc8;--d:-5.4s">
         <span class="beta">BETA</span>
-        <div class="art"><picture><source srcset="/assets/islands/another-dimension-400.avif 400w, /assets/islands/another-dimension.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/another-dimension.webp" srcset="/assets/islands/another-dimension-400.webp 400w, /assets/islands/another-dimension.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" width="760" height="848" alt="A violet floating island split between pink and blue crystals, with a glowing portal ring and floating stepping blocks"></picture></div>
+        <div class="art"><picture><source srcset="/assets/islands/another-dimension-400.avif 400w, /assets/islands/another-dimension.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img loading="lazy" decoding="async" src="/assets/islands/another-dimension.webp" srcset="/assets/islands/another-dimension-400.webp 400w, /assets/islands/another-dimension.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="848" alt="Another Dimension game art: a violet floating island split between pink and blue crystals, with a glowing portal ring and floating stepping blocks"></picture></div>
         <span class="pill tag">Puzzle · Platformer</span>
-        <h3>Another Dimension</h3>
+        <h3><a class="isle-link" href="/games/another-dimension/" data-game="another-dimension">Another Dimension</a></h3>
         <p>Shift between two realities, even mid-air, across 20 mind-bending levels in four surreal worlds.</p>
         <p class="plat">Desktop, phone and Meta Quest</p>
-        <span class="go">Play free <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></span>
-      </a>
+        <div class="isle-acts"><a class="go" href="https://anotherdimensionvr.com/" target="_blank" rel="noopener" data-game="another-dimension-play">Play now <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> Another Dimension (opens in a new tab)</span></a><span class="more" aria-hidden="true">Details →</span></div>
+      </article>
+      <article class="isle" style="--c:#ffb547;--d:-7.2s">
+        <span class="beta">BETA</span>
+        <div class="art"><svg viewBox="0 0 380 390" role="img" aria-labelledby="lp-t">
+          <title id="lp-t">Lap Planet game art: a tiny living planet sitting on a wooden table, with a smoking volcano, a small tornado, a paper plane circling it, a sprouting garden and a constellation glowing above</title>
+          <defs>
+            <radialGradient id="lpSea" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#7fe3ff"/><stop offset=".55" stop-color="#1f7fd1"/><stop offset="1" stop-color="#0b2f6e"/></radialGradient>
+            <radialGradient id="lpAir" r="50%"><stop offset=".78" stop-color="#7fe3ff" stop-opacity="0"/><stop offset=".9" stop-color="#7fe3ff" stop-opacity=".45"/><stop offset="1" stop-color="#7fe3ff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="lpWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9894f"/><stop offset="1" stop-color="#8a5530"/></linearGradient>
+            <radialGradient id="lpLava" r="50%"><stop offset="0" stop-color="#fff2a8"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff3d3d" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g stroke="#ffe9a8" stroke-width="1.4" opacity=".8" fill="none"><path d="M262 40 L298 28 L330 52 L318 84"/></g>
+          <g fill="#fff6d0"><circle cx="262" cy="40" r="3.4"/><circle cx="298" cy="28" r="2.6"/><circle cx="330" cy="52" r="3.8"/><circle cx="318" cy="84" r="2.8"/><circle cx="60" cy="60" r="1.8"/><circle cx="96" cy="34" r="1.4"/></g>
+          <path d="M18 300 H362 L380 352 H0 Z" fill="url(#lpWood)"/>
+          <path d="M0 352 H380 V372 H0 Z" fill="#6b3f22"/>
+          <g stroke="#a86a3d" stroke-width="2" opacity=".55"><path d="M60 312 H170"/><path d="M210 326 H340"/><path d="M30 340 H140"/></g>
+          <ellipse cx="190" cy="306" rx="92" ry="14" fill="#2a160a" opacity=".55"/>
+          <circle cx="190" cy="196" r="118" fill="url(#lpAir)"/>
+          <circle cx="190" cy="196" r="100" fill="url(#lpSea)"/>
+          <path d="M112 160 q18-40 62-34 q26 6 22 28 q-6 22-34 22 q-18 18-40 6 q-14-8-10-22z" fill="#4cc56a"/>
+          <path d="M196 214 q30-16 58-2 q22 14 8 40 q-14 26-46 24 q-30-2-34-28 q-2-22 14-34z" fill="#3fb35e"/>
+          <path d="M214 120 q20-12 38 0 q10 12-6 20 q-22 6-32-20z" fill="#5fd47a"/>
+          <path d="M218 144 l20-34 l20 34 z" fill="#7a4a2e"/>
+          <path d="M231 118 l7-8 l7 8 z" fill="#ff6a3d"/>
+          <circle cx="238" cy="104" r="14" fill="url(#lpLava)"/>
+          <g fill="#e7ecf7" opacity=".85"><circle cx="232" cy="88" r="6"/><circle cx="242" cy="78" r="8"/><circle cx="254" cy="66" r="9"/></g>
+          <g fill="none" stroke="#e9f2ff" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M134 222 h26"/><path d="M138 232 h18"/><path d="M142 242 h12"/><path d="M145 252 h6"/></g>
+          <g fill="#ff8fc8"><circle cx="214" cy="246" r="4"/><circle cx="228" cy="256" r="4"/><circle cx="242" cy="244" r="4"/></g>
+          <g stroke="#2a8a46" stroke-width="2.4"><path d="M214 250 v8"/><path d="M228 260 v8"/><path d="M242 248 v8"/></g>
+          <path d="M70 150 C80 90 150 60 205 78" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4 7" opacity=".6"/>
+          <g transform="translate(58 150) rotate(-62)"><path d="M0 0 L34 10 L0 20 L8 10 Z" fill="#ffffff"/><path d="M8 10 L34 10" stroke="#b9c6e6" stroke-width="1.2"/></g>
+        </svg></div>
+        <span class="pill tag">Tabletop planet · Rated 10+</span>
+        <h3><a class="isle-link" href="/games/lap-planet/" data-game="lap-planet">Lap Planet</a></h3>
+        <p>Play with a small living planet on your table. Poke volcanoes, push tornadoes, fold paper planes, grow a garden and find constellations.</p>
+        <p class="plat">Sit at a table and use your hands · badges and ranks · desktop preview with a mouse</p>
+        <div class="isle-acts"><a class="go" href="https://playlapplanet.com/" target="_blank" rel="noopener" data-game="lap-planet-play">Play now <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> Lap Planet (opens in a new tab)</span></a><span class="more" aria-hidden="true">Details →</span></div>
+      </article>
+    </div>
+    <div class="isles-more">
+      <a class="btn btn-ghost" href="/games/">See all games</a>
+      <a class="btn btn-ghost" href="/hands-free-vr-games/">Hands-free VR games</a>
     </div>
   </section>
 </div>
+
+<section id="pass" class="section pass" aria-labelledby="pass-h" tabindex="-1">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">All-Access Pass</p>
+      <p class="soon-badge">Coming soon · not on sale yet</p>
+      <h2 id="pass-h">One pass for every world.</h2>
+      <p class="lede">Every game here is free while in beta. When the beta ends, the games move behind the All-Access Pass.</p>
+      <div class="count">
+        <p class="count-label" id="count-label">Free beta ends in</p>
+        <ul class="count-grid" id="countdown" role="timer" aria-labelledby="count-label" data-end="2027-01-01T00:00:00-07:00" hidden>
+          <li><b data-u="d">0</b><span>Days</span></li>
+          <li><b data-u="h">00</b><span>Hours</span></li>
+          <li><b data-u="m">00</b><span>Min</span></li>
+          <li><b data-u="s">00</b><span>Sec</span></li>
+        </ul>
+        <p class="count-after">The free beta ends January 1, 2027 at midnight Mountain Time. After that, the games move behind the pass.</p>
+      </div>
+      <a class="btn btn-ghost" href="/all-access-pass/">How the pass will work</a>
+    </div>
+    <div class="card pass-form">
+      <h3>Join the pass waitlist</h3>
+      <form id="pass-form" class="form" action="https://formsubmit.co/info@eyetoad.com" method="POST" novalidate>
+        <div><label for="pw-email">Email</label><input id="pw-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div><label for="pw-name">First name <span class="opt">(optional)</span></label><input id="pw-name" name="first_name" type="text" autocomplete="given-name" placeholder="Your name"></div>
+        <div class="check"><input id="pw-consent" name="consent" type="checkbox" value="yes" required><label for="pw-consent">Email me when the pass launches</label></div>
+        <input type="hidden" name="_subject" value="VRA pass waitlist"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+        <div class="hp" aria-hidden="true"><label for="pw-honey">Leave this empty</label><input id="pw-honey" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-play" type="submit">Join the waitlist</button>
+        <p class="form-status" id="pass-status" role="status" aria-live="polite"></p>
+        <p class="note">No payment now. One email when the pass opens. Unsubscribe anytime. See our <a href="/privacy/">privacy policy</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <section id="lookinsidevr" class="section liv" aria-labelledby="liv-h" tabindex="-1">
   <div class="wrap">
@@ -314,7 +491,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <h2 id="liv-h">Ride inside the human body, an ant colony and a volcano.</h2>
         <p class="lede">LookInsideVR puts you inside things: a bloodstream, a harvester ant nest, a volcano, a smartphone and a tree. Ride in the Meta Quest Browser, on a phone or on a computer. No install and no account.</p>
         <p>Pick Explore mode for a calm ride, or Mission mode for a learning game: find things by looking at them, answer short quizzes and earn a badge. Switch to "Behind me" to see yourself ride.</p>
-        <a class="btn btn-play" href="https://www.lookinsidevr.com/" target="_blank" rel="noopener" data-game="lookinsidevr">Ride free at LookInsideVR.com <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></a>
+        <div class="acts"><a class="btn btn-play" href="https://www.lookinsidevr.com/" target="_blank" rel="noopener" data-game="lookinsidevr">Ride free at LookInsideVR.com <svg class="ext" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg><span class="sr"> (opens in a new tab)</span></a>
+        <a class="btn btn-ghost" href="/games/lookinsidevr/">About LookInsideVR</a></div>
       </div>
       <figure class="liv-art">
         <img src="/assets/lookinsidevr-porthole.svg" width="1200" height="630" loading="lazy" decoding="async" alt="A VR headset with two round lenses. One shows red blood cells above a red ant in an underground tunnel. The other shows a glowing lava seam above circuit traces and a chip.">
@@ -381,7 +559,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <h2 id="oven-h">New worlds are baking right now.</h2>
     <p class="lede">This is the VR gaming division of madwackd.ai studio, and we're just getting started. Here's what's on the bench. Dates are plans, and plans can change.</p>
     <div class="oven">
-      <article class="card"><svg class="mystery" viewBox="0 0 84 84" aria-hidden="true"><ellipse cx="42" cy="30" rx="34" ry="10" fill="#ffb547" opacity=".85"/><path d="M8 31 L42 80 L76 31Z" fill="#3b2f6e"/><text x="42" y="36" font-size="22" text-anchor="middle" fill="#070b1a" font-family="Chakra Petch,sans-serif" font-weight="700">?</text></svg><p class="when">Planned for December 2026</p><h3>Fresh updates to the four islands</h3><p>More to explore in the games you can play today, plus headset testing and comfort upgrades for Virtual Reality Adventure.</p></article>
+      <article class="card"><svg class="mystery" viewBox="0 0 84 84" aria-hidden="true"><ellipse cx="42" cy="30" rx="34" ry="10" fill="#ffb547" opacity=".85"/><path d="M8 31 L42 80 L76 31Z" fill="#3b2f6e"/><text x="42" y="36" font-size="22" text-anchor="middle" fill="#070b1a" font-family="Chakra Petch,sans-serif" font-weight="700">?</text></svg><p class="when">Planned for December 2026</p><h3>Fresh updates to the five games</h3><p>More to explore in the games you can play today, plus headset testing and comfort upgrades for Virtual Reality Adventure.</p></article>
       <article class="card"><svg class="mystery" viewBox="0 0 84 84" aria-hidden="true"><ellipse cx="42" cy="30" rx="34" ry="10" fill="#3ee6ff" opacity=".85"/><path d="M8 31 L42 80 L76 31Z" fill="#3b2f6e"/><text x="42" y="36" font-size="22" text-anchor="middle" fill="#070b1a" font-family="Chakra Petch,sans-serif" font-weight="700">?</text></svg><p class="when">Planned for 2027</p><h3>New worlds we can't name yet</h3><p>Several new VR games are in early development. We'll show them here first when they're ready to play.</p></article>
       <article class="card"><svg class="mystery" viewBox="0 0 84 84" aria-hidden="true"><ellipse cx="42" cy="30" rx="34" ry="10" fill="#ff5fc8" opacity=".85"/><path d="M8 31 L42 80 L76 31Z" fill="#3b2f6e"/><text x="42" y="36" font-size="22" text-anchor="middle" fill="#070b1a" font-family="Chakra Petch,sans-serif" font-weight="700">?</text></svg><p class="when">Always open</p><h3>Your idea, built in VR</h3><p>Some of the worlds we build next will be for other people. Yours could be one of them.</p><a href="/hire/">Tell us your idea</a></article>
     </div>
@@ -441,11 +619,12 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <div class="wrap faq-home">
     <p class="eyebrow">Questions</p>
     <h2 id="faq-h">Frequently asked questions</h2>
-    <details><summary>Are these VR games really free?</summary><p>Yes. All four games are free to play while they are in beta. If we ever add paid extras, we will say so clearly first. The games you can play today will not be locked behind a paywall without notice.</p></details>
-    <details><summary>Do I need a VR headset to play?</summary><p>Not for most of them. Virtual Reality Adventure, Attack of the AI and Another Dimension play in a normal computer browser, and some on phones too. SeatBreak is made for a headset, so you will want a Meta Quest for that one.</p></details>
-    <details><summary>Do I have to download or install anything?</summary><p>No. Each game runs in your web browser. On a Meta Quest, open the game's link in the Quest Browser and press the Enter VR button.</p></details>
-    <details><summary>Can I play sitting down?</summary><p>Yes. SeatBreak and Attack of the AI are designed to be played seated, in a chair or recliner. Our <a href="/blog/seated-vr-games/">guide to seated VR</a> explains how to set up your headset for sitting.</p></details>
-    <details><summary>Who makes these games?</summary><p>They are made by madwackd.ai studio's VR gaming division, founded by Zach Wennstedt. Our goal is to leave your mind a little better than we found it.</p></details>
+    <details><summary>Are these VR games really free?</summary><p>Yes, for now. All five games are free to play during the beta. The free beta ends on January 1, 2027 (Mountain Time). After that, the games move behind the All-Access Pass. The pass is not on sale yet and has no price yet. <a href="#pass">Join the waitlist</a> and we will send one email when it opens.</p></details>
+    <details><summary>What is the All-Access Pass?</summary><p>It is the planned way to keep playing every game after the free beta ends on January 1, 2027. It is coming soon and is not on sale yet. <a href="#pass">Join the waitlist</a> on this page and we will send one email when the pass launches.</p></details>
+    <details><summary>Do I need a VR headset to play?</summary><p>Not for most of them. Virtual Reality Adventure, Attack of the AI and Another Dimension play in a normal computer browser, and some on phones too. Lap Planet has a desktop preview you can try with a mouse, but it is made to be played with your hands in VR. SeatBreak is made for a headset, so you will want a Meta Quest for that one.</p></details>
+    <details><summary>Do I have to download or install anything?</summary><p>No. Each game runs in your web browser. On a Meta Quest, open the game&#x27;s link in the Quest Browser and press the Enter VR button.</p></details>
+    <details><summary>Can I play sitting down?</summary><p>Yes. SeatBreak and Attack of the AI are designed to be played seated, in a chair or recliner, and Lap Planet is played sitting at a table. Our <a href="/blog/seated-vr-games/">guide to seated VR</a> explains how to set up your headset for sitting.</p></details>
+    <details><summary>Who makes these games?</summary><p>They are made by madwackd.ai studio&#x27;s VR gaming division, founded by Zach Wennstedt. Our goal is to leave your mind a little better than we found it.</p></details>
     <details><summary>Can you build a VR game for my business?</summary><p>Yes. We are for hire. Tell us about your idea on our <a href="/hire/">Hire us page</a> and we will reply with honest next steps.</p></details>
   </div>
 </section>
@@ -470,11 +649,18 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <li><a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak escape rooms<span class="sr"> (opens in a new tab)</span></a></li>
       <li><a href="https://www.attackoftheaivr.com/" target="_blank" rel="noopener">Attack of the AI<span class="sr"> (opens in a new tab)</span></a></li>
       <li><a href="https://anotherdimensionvr.com/" target="_blank" rel="noopener">Another Dimension<span class="sr"> (opens in a new tab)</span></a></li>
+      <li><a href="/games/lap-planet/">Lap Planet</a></li>
+      <li><a href="/games/">All games</a></li>
+      <li><a href="https://playlapplanet.com/" target="_blank" rel="noopener">Lap Planet<span class="sr"> (opens in a new tab)</span></a></li>
     </ul></div>
+    <div><h2>Explore</h2><ul><li><a href="/games/">All games</a></li><li><a href="/hands-free-vr-games/">Hands-free VR games</a></li><li><a href="/best-free-webxr-games/">Best free WebXR games</a></li><li><a href="/all-access-pass/">All-Access Pass</a></li><li><a href="/games/lap-planet/">About Lap Planet</a></li></ul></div>
     <div><h2>Studio</h2><ul><li><a href="/mission/">Mission and blueprint</a></li><li><a href="/hire/">Hire us to build your VR game</a></li><li><a href="/blog/">Blog</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
     <div><h2>More worlds</h2><ul><li><a href="https://worldvrmall.com/" rel="nofollow noopener" target="_blank">World VR Mall<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://allofus.one/" rel="nofollow noopener" target="_blank">All of Us VR<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://www.madwackd.ai/" rel="noopener" target="_blank">madwackd.ai studio<span class="sr"> (opens in a new tab)</span></a></li></ul></div>
   </div>
   <p style="margin-top:28px">© 2026 Zach Wennstedt · madwackd.ai studio, VR gaming division. Our games are free while in beta.</p>
 </div></footer>
+<link rel="stylesheet" href="/assets/heart.css">
+<div class="sig-heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35 10.55 20C5.4 15.36 2 12.28 2 8.5A5.42 5.42 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.42 5.42 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54z"/></svg><a href="https://eyetoad.com/">Need a website?</a></div>
+<script src="/assets/home-fx.js" defer></script>
 </body>
 </html>

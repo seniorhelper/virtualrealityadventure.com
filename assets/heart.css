@@ -1,0 +1,8 @@
+/* signature heart: sits below the footer, self-contained colors so it works on any page */
+.sig-heart{display:flex;align-items:center;justify-content:center;gap:10px;padding:18px 16px 26px;background:#070b1a;color:#eef2ff;font:700 .95rem/1.4 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.sig-heart svg{width:20px;height:20px;flex:none;display:block;fill:#ff2d55;filter:drop-shadow(0 0 6px rgba(255,45,85,.55));transform-origin:50% 60%;animation:sig-beat 1.6s ease-in-out infinite}
+.sig-heart a{color:#eef2ff;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.sig-heart a:hover{color:#ff8fa8}
+.sig-heart a:focus-visible{outline:3px solid #ffd24a;outline-offset:3px;border-radius:4px}
+@keyframes sig-beat{0%,40%,100%{transform:scale(1)}12%{transform:scale(1.18)}24%{transform:scale(1.04)}32%{transform:scale(1.14)}}
+@media (prefers-reduced-motion:reduce){.sig-heart svg{animation:none}}

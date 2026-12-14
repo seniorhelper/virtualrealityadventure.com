@@ -1,0 +1,54 @@
+/* virtualrealityadventure.com: games hub, game pages, pass page. Loaded after site.css */
+.btn{border-radius:6px}
+.pill,.tag{border-radius:4px}
+.btn-play{border-radius:6px}
+.btn-ghost{border-radius:6px;border-width:2px}
+.tag{display:inline-block;font:700 .78rem var(--body);letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-left:4px solid var(--cyan)}
+.tag.t-seated{border-left-color:var(--green)}
+.tag.t-hands{border-left-color:var(--pink)}
+.tag.t-quest{border-left-color:var(--violet)}
+.tag.t-phonepc{border-left-color:var(--amber)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.hero-g{padding:6px 0 10px}
+.hero-g .lede{margin-bottom:0}
+.glance{margin:28px 0}
+.glance dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:0}
+.glance dt{font-weight:800;color:var(--muted)}
+.glance dd{margin:0}
+@media (max-width:480px){.glance dl{grid-template-columns:1fr}.glance dt{margin-top:6px}}
+.wide{width:min(var(--max),100% - 32px);margin:0 auto;padding:18px 0 80px}
+.wide h1{font-size:clamp(2rem,5vw,3.4rem);margin-top:.3em}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.filters button{font:800 .98rem var(--body);min-height:46px;padding:8px 18px;border:2px solid var(--cyan);background:transparent;color:var(--text);border-radius:6px;cursor:pointer}
+.filters button:hover{background:var(--panel)}
+.filters button[aria-pressed="true"]{background:var(--cyan);color:#04121a}
+.count{color:var(--muted);margin:0 0 18px}
+.dir{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px;list-style:none;padding:0;margin:0}
+.gcard{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--cyan);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.gcard[hidden]{display:none}
+.gcard h2,.gcard h3{font-size:1.4rem;margin:0}
+.gcard h2 a,.gcard h3 a{color:var(--text);text-decoration:none}
+.gcard h2 a:hover,.gcard h3 a:hover{color:var(--cyan)}
+.gcard p{margin:0;color:var(--muted)}
+.gcard .tags{margin:0}
+.gcard .cta-row{margin:auto 0 0;padding-top:8px}
+.gcard .btn{min-height:44px;padding:8px 16px;font-size:.95rem}
+.gcard:nth-child(2n){border-top-color:var(--pink)}
+.gcard:nth-child(3n){border-top-color:var(--amber)}
+.gcard:nth-child(4n){border-top-color:var(--violet)}
+.gcard:nth-child(5n){border-top-color:var(--green)}
+.rel{display:grid;gap:12px;margin-top:16px}
+.rel a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 18px;text-decoration:none;font-weight:700;color:var(--text)}
+.rel a span{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.rel a:hover{border-color:var(--cyan)}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.countdown div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 6px;text-align:center}
+.countdown b{display:block;font:700 clamp(1.6rem,7vw,2.6rem) var(--head);color:var(--cyan)}
+.countdown span{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.consent{display:flex;gap:12px;align-items:flex-start}
+.consent input{width:24px;min-height:24px;height:24px;flex:none;margin-top:4px;accent-color:var(--cyan)}
+.consent label{margin:0;font-weight:600}
+.form-status.ok{color:var(--green)}
+.form-status.err{color:var(--pink)}
+.wl{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,4vw,30px);margin:24px 0}

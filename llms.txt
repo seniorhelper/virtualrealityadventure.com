@@ -1,21 +1,35 @@
 # Virtual Reality Adventure
 
-> The gateway to madwackd.ai studio's free browser VR games (VR gaming division, founded by Zach Wennstedt). Four games, free while in beta, no install: play in the Meta Quest Browser or on a computer.
+> The gateway to madwackd.ai studio's browser VR games (VR gaming division, founded by Zach Wennstedt). Five games plus LookInsideVR rides, free while in beta (free beta ends January 1, 2027, when an All-Access Pass opens). No install: play in the Meta Quest Browser, on a computer or phone.
 
 ## Games
-- [Virtual Reality Adventure](https://virtualrealityadventure.com/play/): explore seven 3D worlds with a guide named Coburn; PC and phone, headset mode in early beta.
-- [SeatBreak](https://www.seatbreak.com/): eleven seated VR escape rooms for Meta Quest; hands, controllers or gaze.
-- [Attack of the AI](https://www.attackoftheaivr.com/): a seated space cockpit where kindness wins; VR or mouse and keyboard.
-- [Another Dimension](https://anotherdimensionvr.com/): a reality-shifting puzzle platformer, 20 levels in four worlds.
+- [Free VR Games You Can Play in Your Browser](https://virtualrealityadventure.com/games/): Free VR games you can play in your browser: seated escape rooms, hands-free worlds, a space cockpit and more. Filter by seated, hands-free, Quest or phone and PC.
+- [Free Seated VR Escape Room: SeatBreak for Meta Quest](https://virtualrealityadventure.com/games/seatbreak/): SeatBreak is a free seated VR escape room for Meta Quest: eleven rooms, hands, controllers or gaze, no install. Also plays on a regular screen.
+- [Attack of the AI: Free Seated VR Space Shooter, No Death](https://virtualrealityadventure.com/games/attack-of-the-ai/): Attack of the AI is a free seated VR space cockpit game for Meta Quest 3: hands or controllers, or mouse and keyboard. Family friendly, no death.
+- [Lap Planet: Hands-Only VR Game for Quest](https://virtualrealityadventure.com/games/lap-planet/): Lap Planet is a hands-only VR game about a small living planet at your table: poke volcanoes, fly paper planes, grow a garden. Ages 10+, desktop preview included.
+- [LookInsideVR: Free Seated VR Rides Inside the Human Body](https://virtualrealityadventure.com/games/lookinsidevr/): LookInsideVR offers free-in-beta seated WebXR rides: inside the human body, an ant colony, a volcano and more. Gaze controls, Explore or Mission mode.
+- [Another Dimension: Free Reality-Shifting VR Puzzle Platformer](https://virtualrealityadventure.com/games/another-dimension/): Another Dimension is a free browser puzzle platformer: shift between two realities across 20 levels and four worlds. Plays on desktop, phone and Meta Quest.
+- [Free 3D Adventure Game in Your Browser](https://virtualrealityadventure.com/games/virtual-reality-adventure/): Play Virtual Reality Adventure free in your browser: seven 3D worlds, a guide named Coburn, 84 gems to find. Works on PC and phone; headset mode is in early beta.
 
-## New project
-- [LookInsideVR](https://www.lookinsidevr.com/): free-while-in-beta WebXR rides inside the human body, a red ant colony, a volcano, a smartphone and a tree. Explore mode or Mission mode (find-it targets, quizzes, badges). Meta Quest Browser, phone or computer; no install.
+## Hands-free and pass
+- [Best Free WebXR Games You Can Play in Your Browser (2026)](https://virtualrealityadventure.com/best-free-webxr-games/): Free WebXR games and browser VR games you can play on Meta Quest, phone or PC with no install. 14 picks, sorted by seated, action, puzzle and more.
+- [Hands-Free VR Games: Play Without Controllers on Quest 3](https://virtualrealityadventure.com/hands-free-vr-games/): Hands-free VR games and VR games without controllers: which of our free browser games work with hand tracking or gaze on Quest 3, plus how to turn hand tracking on.
+- [All-Access Pass Waitlist](https://virtualrealityadventure.com/all-access-pass/): Join the waitlist for the Virtual Reality Adventure All-Access Pass. Not on sale yet; no price. Our games are free while in beta, planned to end January 1, 2027.
 
 ## Studio
-- [Mission and AI-for-good blueprint](https://virtualrealityadventure.com/mission/): why we design seated-first and kind, plus our concept for a data center that gives back.
-- [Hire us](https://virtualrealityadventure.com/hire/): we build browser VR games and experiences for businesses, events, museums and classrooms.
+- [Play Virtual Reality Adventure](https://virtualrealityadventure.com/play/): Explore seven huge 3D worlds with Coburn, your adventure guide. Dinosaurs, glowing mushrooms, floating islands, a frozen aurora peak and a moon base. Free on phone, PC and VR headsets.
+- [Our Mission and the AI-for-Good Blueprint](https://virtualrealityadventure.com/mission/): Why madwackd.ai studio makes kind, seated-first VR games, and our concept for a data center that warms homes, cleans water and grows a nature reserve.
+- [Hire a VR Game Studio](https://virtualrealityadventure.com/hire/): Want a VR game for your business or idea? madwackd.ai studio builds browser VR games people open with a link, on Meta Quest, PC and phone.
 
 ## Guides
-- [WebXR games: play free VR in the Quest Browser](https://virtualrealityadventure.com/blog/webxr-games-quest-browser/): how browser VR works and how to launch it, step by step.
-- [Seated VR games](https://virtualrealityadventure.com/blog/seated-vr-games/): setting up a headset for a chair, couch or wheelchair, and spotting seated-friendly games.
-- [How much does it cost to make a VR game?](https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/): cost drivers with sourced wage and fee data.
+- [How Much Does It Cost to Make a VR Game? Honest Math](https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/): What really drives VR game cost: scope, team, engine, store fees, headset testing and frame rate, with BLS wage math and questions to ask any studio.
+- [Free VR Escape Rooms You Can Play Today (Browser and Quest)](https://virtualrealityadventure.com/blog/free-vr-escape-rooms/): Free VR escape room options for browser and Quest: what&#x27;s verified free, what&#x27;s a demo or paid, and how to play seated. SeatBreak included.
+- [Learn the Human Body in VR: Free Experiences for Kids and Classrooms](https://virtualrealityadventure.com/blog/learn-human-body-in-vr/): Human body VR for kids and classrooms: what&#x27;s verified free, Meta&#x27;s age rules, other anatomy apps and tips for teachers. LookInsideVR included.
+- [Got a New Quest 3 or 3S? Free Things to Try in Your First Hour](https://virtualrealityadventure.com/blog/new-quest-3-free-things-to-try/): New Quest 3 or 3S? A first-hour plan with free things to do: set your boundary, try hand tracking, passthrough, free apps and browser VR games.
+- [Quest 3 Hand Tracking Not Working? Quick Fixes That Actually Help](https://virtualrealityadventure.com/blog/quest-hand-tracking-not-working/): Quest 3 hand tracking not working? Check the setting, the game, your lighting and your hand position, then restart and update. Step-by-step fixes.
+- [Seated VR Games: How to Play VR Sitting Down](https://virtualrealityadventure.com/blog/seated-vr-games/): How to play VR on a chair, couch or wheelchair: Quest seated setup, comfort settings, a safety checklist, and how to tell if a game is seated-friendly.
+- [VR for Seniors: A Gentle, Seated Starter Guide](https://virtualrealityadventure.com/blog/vr-for-seniors/): VR games for seniors: a seated starter guide covering setup, fatigue, grip, dizziness, caregiver tips and gentle games to try, with sources.
+- [Best VR Games Without Controllers (Hands-Only) for Quest 3 and 3S](https://virtualrealityadventure.com/blog/vr-games-without-controllers/): VR games without controllers: hands-only picks for Quest 3 and 3S, how hand tracking works, its limits, and free browser games to try seated.
+- [VR in a Wheelchair: Seated Settings and Accessible Quest Games](https://virtualrealityadventure.com/blog/vr-in-a-wheelchair/): VR in a wheelchair on Meta Quest: stationary boundary steps, accessibility settings Meta lists, what to check in a game, and seated game picks.
+- [VR Without Motion Sickness: Comfort Settings and Calm Games](https://virtualrealityadventure.com/blog/vr-without-motion-sickness/): VR motion sickness explained with sources: which comfort settings help, how long to play, seated tips and calm games for sensitive players.
+- [WebXR Games: How to Play Free VR in the Quest Browser](https://virtualrealityadventure.com/blog/webxr-games-quest-browser/): How to play free WebXR games in the Meta Quest Browser with no install: setup steps, browser vs. store apps, comfort tips, no-headset play and fixes.

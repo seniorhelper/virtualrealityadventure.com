@@ -19,7 +19,6 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-<link rel="preload" as="image" imagesrcset="/assets/islands/adventure-400.avif 400w, /assets/islands/adventure.avif 760w" imagesizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 270px" type="image/avif" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
@@ -328,7 +327,8 @@ p{margin:0 0 1.1em}
 .bigcount .count-grid{max-width:none}
 .count-label{font:700 .9rem var(--head);letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
 .count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
-.count-grid[hidden]{display:none}
+.count-grid[hidden]{display:grid;visibility:hidden}
+.beta-over .count-grid,.beta-over .count-after{display:none}
 .count-grid li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
 .count-grid span{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .bigcount .count-grid b{display:block;font:700 clamp(2rem,9vw,4rem)/1.1 var(--head);color:var(--text);font-variant-numeric:tabular-nums}
@@ -398,9 +398,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <p class="eyebrow">madwackd.ai studio · VR gaming division</p>
     <h1 id="hero-h" class="before-only"><span class="w w1 kw">Twelve VR games.</span> <span class="w w2">Free until midnight</span> <span class="w w3">December 31.</span></h1>
     <h1 class="after-only">Twelve VR games. One pass.</h1>
-    <div class="bigcount">
+    <div class="bigcount" role="timer" aria-labelledby="count-label">
       <p class="count-label" id="count-label">Free beta ends in</p>
-      <ul class="count-grid" id="countdown" role="timer" aria-labelledby="count-label" data-end="2027-01-01T00:00:00-07:00" hidden>
+      <ul class="count-grid" id="countdown" data-end="2027-01-01T00:00:00-07:00" hidden>
         <li><b data-u="d">0</b><span>Days</span></li>
         <li><b data-u="h">00</b><span>Hours</span></li>
         <li><b data-u="m">00</b><span>Min</span></li>
@@ -422,7 +422,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <div class="isles">
       <article class="isle" style="--c:#7ee07a;--d:0s">
         <span class="beta">BETA</span>
-        <div class="art"><picture><source srcset="/assets/islands/adventure-400.avif 400w, /assets/islands/adventure.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img src="/assets/islands/adventure.webp" srcset="/assets/islands/adventure-400.webp 400w, /assets/islands/adventure.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="866" alt="Virtual Reality Adventure game art: a floating forest island with pine trees, an orange tent, a glowing campfire and a waterfall spilling off the edge" fetchpriority="high"></picture></div>
+        <div class="art"><picture><source srcset="/assets/islands/adventure-400.avif 400w, /assets/islands/adventure.avif 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" type="image/avif"><img src="/assets/islands/adventure.webp" srcset="/assets/islands/adventure-400.webp 400w, /assets/islands/adventure.webp 760w" sizes="(max-width:560px) 88vw, (max-width:1060px) 42vw, 300px" width="760" height="866" alt="Virtual Reality Adventure game art: a floating forest island with pine trees, an orange tent, a glowing campfire and a waterfall spilling off the edge"></picture></div>
         <span class="pill tag">Adventure · Explore</span>
         <h3><a class="isle-link" href="/games/virtual-reality-adventure/" data-game="adventure">Virtual Reality Adventure</a></h3>
         <p>Camp out with Coburn, your guide, and explore seven giant 3D worlds full of gems and hidden relics.</p>

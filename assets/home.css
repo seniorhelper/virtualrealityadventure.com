@@ -195,7 +195,8 @@
 .bigcount .count-grid{max-width:none}
 .count-label{font:700 .9rem var(--head);letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
 .count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
-.count-grid[hidden]{display:none}
+.count-grid[hidden]{display:grid;visibility:hidden}
+.beta-over .count-grid,.beta-over .count-after{display:none}
 .count-grid li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center}
 .count-grid span{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .bigcount .count-grid b{display:block;font:700 clamp(2rem,9vw,4rem)/1.1 var(--head);color:var(--text);font-variant-numeric:tabular-nums}

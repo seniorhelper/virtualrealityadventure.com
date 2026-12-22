@@ -51,7 +51,7 @@
     var draw=function(){
       var left=Math.max(0,end-Date.now());
       if(!left){
-        clearInterval(timer);
+        clearInterval(timer); root.classList.add('beta-over');
         var lbl=d.getElementById('count-label'); if(lbl) lbl.textContent='The free beta has ended';
       }
       var s=Math.floor(left/1000);
@@ -61,37 +61,5 @@
       parts.s.textContent=pad(s%60);
     };
     if(!isNaN(end)&&parts.d){ draw(); timer=setInterval(draw,1000); cd.hidden=false; }
-  }
-
-  /* ---- pass waitlist form (FormSubmit AJAX, mailto fallback) ---- */
-  var f=d.getElementById('pass-form');
-  if(f){
-    var st=d.getElementById('pass-status'), btn=f.querySelector('button[type="submit"]');
-    var fail=function(){
-      st.className='form-status err';
-      st.innerHTML='Sorry, that did not go through. Please email <a href="mailto:info@eyetoad.com?subject=VRA%20pass%20waitlist">info@eyetoad.com</a> and we will add you.';
-    };
-    f.addEventListener('submit',function(e){
-      e.preventDefault();
-      if(!f.checkValidity()){ f.reportValidity(); return; }
-      if(f.elements._honey.value){ f.reset(); st.className='form-status ok'; st.textContent='Thanks! You are on the list.'; return; }
-      btn.disabled=true; st.className='form-status'; st.textContent='Sending...';
-      var data={
-        email:f.elements.email.value.trim(),
-        first_name:f.elements.first_name.value.trim(),
-        consent:'Yes: email me when the pass launches',
-        _subject:'VRA pass waitlist', _template:'table', _captcha:'false', _honey:''
-      };
-      fetch('https://formsubmit.co/ajax/info@eyetoad.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-        .then(function(r){ if(!r.ok) throw 0; return r.json(); })
-        .then(function(j){
-          if(!j||String(j.success)!=='true') throw 0;
-          f.reset(); st.className='form-status ok';
-          st.textContent='Thanks! You are on the list. We will send one email when the pass opens.';
-          try{ gtag('event','generate_lead',{form:'pass_waitlist'}); }catch(_){}
-        })
-        .catch(fail)
-        .then(function(){ btn.disabled=false; });
-    });
   }
 })();

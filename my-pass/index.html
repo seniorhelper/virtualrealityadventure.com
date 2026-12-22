@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com; connect-src 'self' https://vra-pass.pages.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Pass | Virtual Reality Adventure</title>
+<meta name="description" content="Check your VR All-Access Pass or cancel it.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://virtualrealityadventure.com/my-pass/">
+<meta name="theme-color" content="#070b1a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Virtual Reality Adventure">
+<meta property="og:title" content="My Pass | Virtual Reality Adventure">
+<meta property="og:description" content="Check your VR All-Access Pass or cancel it.">
+<meta property="og:url" content="https://virtualrealityadventure.com/my-pass/">
+<meta property="og:image" content="https://virtualrealityadventure.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/games.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://virtualrealityadventure.com/#org", "name": "madwackd.ai studio", "alternateName": "madwackd.ai studio VR gaming division", "url": "https://virtualrealityadventure.com/", "logo": "https://virtualrealityadventure.com/assets/logo-512.png", "sameAs": ["https://www.madwackd.ai/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://virtualrealityadventure.com/"}, {"@type": "ListItem", "position": 2, "name": "My pass", "item": "https://virtualrealityadventure.com/my-pass/"}]}, {"@type": "WebPage", "@id": "https://virtualrealityadventure.com/my-pass/#page", "name": "My pass", "url": "https://virtualrealityadventure.com/my-pass/"}]}
+</script>
+</head>
+<body class="page-inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#ff5fc8"/></linearGradient></defs><ellipse cx="32" cy="24" rx="24" ry="8" fill="url(#lg)"/><path d="M10 25 L32 58 L54 25 Z" fill="#3b2f6e"/><path d="M20 25 L32 46 L44 25Z" fill="#5a4aa0"/></svg><span>Virtual Reality Adventure</span></a>
+  <nav class="nav" aria-label="Main"><a href="/games/">Games</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/">Blog</a><a href="/hire/" class="hide-sm">Hire us</a><a href="/all-access-pass/">Pass</a></nav>
+</div></header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">My pass</li></ol></nav>
+<main id="main" class="article passpage">
+  <p class="eyebrow">All-Access Pass</p>
+  <h1 id="mp-h">My pass</h1>
+  <div id="won" class="summary" hidden><p><b>You're in. Thank you!</b> This is your pass code:</p><p id="code" style="font:700 clamp(1.5rem,7vw,2.4rem) var(--head);letter-spacing:.06em;margin:0 0 12px"></p><p><button class="btn btn-play" type="button" id="copy">Copy code</button></p><p>Save it now: take a screenshot or write it down. Anyone who has it can use your pass, so keep it private.</p></div>
+  <p id="state" class="summary" role="status" aria-live="polite" hidden></p>
+  <form id="look" class="form wl" novalidate>
+    <div><label for="pc">Your pass code</label><input id="pc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="ABCD-EFGH-JKMN"></div>
+    <div><button class="btn btn-play" type="submit">Check my pass</button></div>
+  </form>
+  <div id="cancelbox" hidden><p>Cancelling stops the next payment. You keep playing until the time you paid for runs out.</p><button class="btn btn-ghost" type="button" id="cancel">Cancel my pass</button></div>
+  <p>Lost your code, or something looks wrong? Email <a href="mailto:info@eyetoad.com?subject=VR%20pass%20help">info@eyetoad.com</a> from the address you paid with. See the <a href="/pass-terms/">pass terms</a>.</p>
+</main>
+<script src="/assets/pass.js" defer></script>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><h2>Play free</h2><ul>
+      <li><a href="/games/virtual-reality-adventure/">Virtual Reality Adventure</a></li>
+      <li><a href="/games/seatbreak/">SeatBreak escape rooms</a></li>
+      <li><a href="/games/attack-of-the-ai/">Attack of the AI</a></li>
+      <li><a href="/games/another-dimension/">Another Dimension</a></li>
+      <li><a href="/games/lap-planet/">Lap Planet</a></li>
+      <li><a href="/games/lookinsidevr/">LookInsideVR</a></li>
+    </ul></div>
+    <div><h2>Explore</h2><ul><li><a href="/games/">All games</a></li><li><a href="/hands-free-vr-games/">Hands-free VR games</a></li><li><a href="/best-free-webxr-games/">Best free WebXR games</a></li><li><a href="/all-access-pass/">All-Access Pass</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+    <div><h2>Studio</h2><ul><li><a href="/mission/">Mission and blueprint</a></li><li><a href="/hire/">Hire us to build your VR game</a></li><li><a href="/my-pass/">My pass</a></li><li><a href="/pass-terms/">Pass terms</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+    <div><h2>More worlds</h2><ul><li><a href="https://worldvrmall.com/" rel="nofollow noopener" target="_blank">World VR Mall<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://allofus.one/" rel="nofollow noopener" target="_blank">All of Us VR<span class="sr"> (opens in a new tab)</span></a></li><li><a href="https://www.madwackd.ai/" rel="noopener" target="_blank">madwackd.ai studio<span class="sr"> (opens in a new tab)</span></a></li></ul></div>
+  </div>
+  <p style="margin-top:28px">© 2026 Zach Wennstedt · madwackd.ai studio, VR gaming division. Our games are free while in beta.</p>
+</div></footer>
+<link rel="stylesheet" href="/assets/heart.css">
+<div class="sig-heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35 10.55 20C5.4 15.36 2 12.28 2 8.5A5.42 5.42 0 0 1 7.5 3c1.74 0 3.41.81 4.5 2.09A6 6 0 0 1 16.5 3 5.42 5.42 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.54z"/></svg><a href="https://eyetoad.com/">Need a website?</a></div>
+</body>
+</html>

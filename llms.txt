@@ -1,6 +1,6 @@
 # Virtual Reality Adventure
 
-> The gateway to madwackd.ai studio's browser VR games (VR gaming division, founded by Zach Wennstedt). Five games plus LookInsideVR rides, free while in beta (free beta ends January 1, 2027, when an All-Access Pass opens). No install: play in the Meta Quest Browser, on a computer or phone.
+> The gateway to madwackd.ai studio's browser VR games (VR gaming division, founded by Zach Wennstedt). Twelve games in the All-Access Pass. All are free until midnight Mountain Time on December 31, 2026. Founder pass price until then: $39 once for all of 2027, or $4.99 a month. Regular 2027 price: $79 a year or $9.99 a month. No install: play in the Meta Quest Browser, on a computer or phone.
 
 ## Games
 - [Free VR Games You Can Play in Your Browser](https://virtualrealityadventure.com/games/): Free VR games you can play in your browser: seated escape rooms, hands-free worlds, a space cockpit and more. Filter by seated, hands-free, Quest or phone and PC.
@@ -11,10 +11,31 @@
 - [Another Dimension: Free Reality-Shifting VR Puzzle Platformer](https://virtualrealityadventure.com/games/another-dimension/): Another Dimension is a free browser puzzle platformer: shift between two realities across 20 levels and four worlds. Plays on desktop, phone and Meta Quest.
 - [Free 3D Adventure Game in Your Browser](https://virtualrealityadventure.com/games/virtual-reality-adventure/): Play Virtual Reality Adventure free in your browser: seven 3D worlds, a guide named Coburn, 84 gems to find. Works on PC and phone; headset mode is in early beta.
 
+## More games in the pass
+- [CouchCape](https://www.couchcape.com/): Be the hero from your couch. Seven original heroes, a floating sky city, and only your hands, eyes and voice.
+- [The VR Galaxy](https://thevrgalaxy.com/): Explore 15 alien worlds, fly a jetpack, ride a space roller coaster and turn jammed aliens into friends.
+- [VR Flying Simulator](https://vrflyingsimulator.com/): Take off in a trainer, an airliner or a fighter-style jet. Pick your weather, fly a lesson or land the challenge.
+- [MyLifeVR](https://www.mylifevr.com/): Step into ten other lives, from firefighter to surgeon to home builder: the work day and the life around it.
+- [LookInsideVR](https://www.lookinsidevr.com/): Nine seated rides inside a human body, a volcano, an ant colony, a hurricane and more.
+- [BuildRobotVR](https://www.buildrobotvr.com/): Build real robots in a VR lab, starting with a soda can that shakes and working up to androids.
+- [VR STEM Learn](https://www.vrstemlearn.com/): Run real experiments, teach a robot, and redo famous discoveries with your own hands.
+
+## More from the studio (not part of the pass)
+- [I Can Dream It](https://www.icandreamit.com/): Type or say a wish and AI builds a 3D game you can step inside. Has its own free starter credits.
+- [Phoenix's World](https://phoenixsworld.com/): Songs, letters, buttons and a rainbow river to a castle. No ads and no sign-ups.
+- [BethlehemVR](https://www.bethlehemvr.com/): Walk through nine scenes from the life of Jesus with narration, music and verse games.
+- [Brains That Grow](https://brainsthatgrow.com/): Short, hands-on lessons and games in Spanish, French, math, coding and more.
+- [Inventions Come To Life](https://www.inventionscometolife.com/): Walk a 3D lab from first sketch to a provisional patent package you file yourself.
+- [The Great AI Race](https://www.greatairace.com/): See who is winning AI on a giant neon race track, with the sources behind it.
+- [World VR Mall](https://worldvrmall.com/): A 3D mall with real stores. Walk it on a phone or laptop, or step in with a headset.
+- [RemodelingVR](https://www.remodelingvr.com/): Stand next to a full-size walk-in tub and swap wall finishes before you remodel.
+- [Watch VR Movie](https://www.watchvrmovie.com/): Our online VR movie theater, premiering THE EARTH MOVIE.
+
 ## Hands-free and pass
 - [Best Free WebXR Games You Can Play in Your Browser (2026)](https://virtualrealityadventure.com/best-free-webxr-games/): Free WebXR games and browser VR games you can play on Meta Quest, phone or PC with no install. 14 picks, sorted by seated, action, puzzle and more.
 - [Hands-Free VR Games: Play Without Controllers on Quest 3](https://virtualrealityadventure.com/hands-free-vr-games/): Hands-free VR games and VR games without controllers: which of our free browser games work with hand tracking or gaze on Quest 3, plus how to turn hand tracking on.
-- [All-Access Pass Waitlist](https://virtualrealityadventure.com/all-access-pass/): Join the waitlist for the Virtual Reality Adventure All-Access Pass. Not on sale yet; no price. Our games are free while in beta, planned to end January 1, 2027.
+- [VR All-Access Pass](https://virtualrealityadventure.com/all-access-pass/): Plans, prices, what is covered and how cancelling works.
+- [Pass terms](https://virtualrealityadventure.com/pass-terms/): Plain-English terms for the pass.
 
 ## Studio
 - [Play Virtual Reality Adventure](https://virtualrealityadventure.com/play/): Explore seven huge 3D worlds with Coburn, your adventure guide. Dinosaurs, glowing mushrooms, floating islands, a frozen aurora peak and a moon base. Free on phone, PC and VR headsets.

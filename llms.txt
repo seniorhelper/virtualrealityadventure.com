@@ -43,6 +43,7 @@
 - [Hire a VR Game Studio](https://virtualrealityadventure.com/hire/): Want a VR game for your business or idea? madwackd.ai studio builds browser VR games people open with a link, on Meta Quest, PC and phone.
 
 ## Guides
+- [How to Cast a VR Headset to a TV So Family Can Watch](https://virtualrealityadventure.com/blog/cast-vr-headset-to-tv/): Cast your VR headset to a TV, phone or laptop: Meta Quest and PS VR2 steps, fixes when casting fails, and how to run family turns.
 - [How Much Does It Cost to Make a VR Game? Honest Math](https://virtualrealityadventure.com/blog/cost-to-make-a-vr-game/): What really drives VR game cost: scope, team, engine, store fees, headset testing and frame rate, with BLS wage math and questions to ask any studio.
 - [Free VR Escape Rooms You Can Play Today (Browser and Quest)](https://virtualrealityadventure.com/blog/free-vr-escape-rooms/): Free VR escape room options for browser and Quest: what&#x27;s verified free, what&#x27;s a demo or paid, and how to play seated. SeatBreak included.
 - [Learn the Human Body in VR: Free Experiences for Kids and Classrooms](https://virtualrealityadventure.com/blog/learn-human-body-in-vr/): Human body VR for kids and classrooms: what&#x27;s verified free, Meta&#x27;s age rules, other anatomy apps and tips for teachers. LookInsideVR included.

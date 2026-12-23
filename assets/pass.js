@@ -1,5 +1,5 @@
-if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.pathname)){document.documentElement.textContent='';throw new Error('This page cannot be shown inside another site.');}
-/* virtualrealityadventure.com: pass plans, checkout hand-off, early-access list, My Pass. No secrets here. */
+if(window.top!==window.self&&/^\/all-access-pass\//.test(location.pathname)){document.documentElement.textContent='';throw new Error('This page cannot be shown inside another site.');}
+/* virtualrealityadventure.com: pass plans, checkout hand-off, early-access list. No secrets here. */
 (function(){
   'use strict';
   var API='https://vra-pass.pages.dev/api/', d=document, $=function(i){return d.getElementById(i)}, t0=Date.now(), cfg=null;
@@ -24,8 +24,9 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
   function again(id){try{if(wid[id]!==undefined)window.turnstile.reset(wid[id]);}catch(_){}}
 
   /* ---- plans ---- */
-  var buy=$('buy');
+  var buy=$('buy'), kid=''; try{kid=sessionStorage.getItem('vrask')||'';}catch(_){}
   if(buy){
+    if(kid){$('for-kid').hidden=false;$('for-code').textContent=kid.slice(0,3)+'-'+kid.slice(3);}
     var TERMS={
       year:['Founder Year: $39.00 today','You pay $39.00 once. It covers you through December 31, 2027 and does not renew.'],
       month:['Founder Monthly: $4.99 today','You pay $4.99 today, which covers you through January 31, 2027. Then $4.99 is charged automatically every month from February 1, 2027 until you cancel. Cancel online any time on the My Pass page.'],
@@ -49,7 +50,7 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
       e.preventDefault();
       if(!$('agree').checked){say(st,'Please check the box to agree first.',true);$('agree').focus();return;}
       go.disabled=true; say(st,'Opening the secure payment page...');
-      post('checkout',{plan:plan,agree:true,ts:token('ts-buy'),_t:Date.now()-t0,_honey:buy.elements._honey.value}).then(function(j){
+      post('checkout',{plan:plan,ask:kid,agree:true,ts:token('ts-buy'),_t:Date.now()-t0,_honey:buy.elements._honey.value}).then(function(j){
         if(j._ok&&/^https:\/\/checkout\.stripe\.com\//.test(j.url||'')){track('begin_checkout',{currency:'USD',value:COST[plan]});location.href=j.url;return;}
         say(st,why(j),true); go.disabled=false; again('ts-buy');
       }).catch(function(){say(st,why({}),true);go.disabled=false;again('ts-buy');});
@@ -70,38 +71,6 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
       post('join',{email:em,first_name:jn.elements.first_name.value,consent:true,ts:token('ts-join'),_t:Date.now()-t0,_honey:jn.elements._honey.value}).then(function(j){
         if(!j._ok)throw j; jn.reset(); say(js,"You're on the list. We'll email you about new betas and deals."); track('generate_lead',{form:'early_access'});
       }).catch(function(j){say(js,why(j||{}),true);}).then(function(){jb.disabled=false;again('ts-join');});
-    });
-  }
-
-  /* ---- My Pass ---- */
-  var look=$('look');
-  if(look){
-    var state=$('state'), box=$('cancelbox'), cur='';
-    var tell=function(m){state.hidden=false;state.textContent=m;};
-    var show=function(code,j){
-      cur=code; $('pc').value=code;
-      tell(!j.active?'This pass is not active.':j.plan==='year'?'Your Founder Year is active through December 31, 2027. It does not renew.':j.plan==='year27'?'Your 12-Month Pass is active through '+day(j.until)+'. It does not renew.':j.renews?(j.plan==='month27'?'Your Monthly Pass is active. It renews at $9.99 on ':'Your Founder Monthly pass is active. It renews at $4.99 on ')+day(j.until)+'.':'Your pass is cancelled. You will not be charged again, and you can keep playing until '+day(j.until)+'.');
-      box.hidden=!(j.active&&j.renews);
-    };
-    var sid=new URLSearchParams(location.search).get('session_id');
-    if(sid){
-      history.replaceState(null,'','/my-pass/'); tell('Getting your pass...');
-      var tries=0, claim=function(){post('claim',{session_id:sid}).then(function(j){
-        if(j._ok){$('mp-h').textContent='Your pass is ready';$('won').hidden=false;$('code').textContent=j.code;show(j.code,j);return;}
-        if(++tries<4){setTimeout(claim,2500);return;}
-        tell('We could not load your pass yet. If you paid, your code is also on your Stripe receipt, or email info@eyetoad.com and we will sort it out.');
-      }).catch(function(){if(++tries<4)setTimeout(claim,2500);else tell('We could not reach the pass server. Please email info@eyetoad.com.');});};
-      claim();
-    }
-    $('copy').addEventListener('click',function(){var b=this;navigator.clipboard.writeText($('code').textContent).then(function(){b.textContent='Copied';},function(){b.textContent='Please write it down';});});
-    look.addEventListener('submit',function(e){
-      e.preventDefault(); var c=$('pc').value; if(c.replace(/[^A-Za-z0-9]/g,'').length!==12){tell('A pass code has 12 letters and numbers.');return;}
-      tell('Checking...'); box.hidden=true;
-      post('pass',{code:c}).then(function(j){if(j._s===404){tell('We do not know that code. Please check each letter.');return;}if(!j._ok)throw 0;show(c,j);}).catch(function(){tell('Sorry, we could not check that right now. Please try again.');});
-    });
-    $('cancel').addEventListener('click',function(){
-      var b=this; b.disabled=true;
-      post('cancel',{code:cur}).then(function(j){if(!j._ok)throw 0;show(cur,j);}).catch(function(){tell('Sorry, the cancel did not go through. Please try again, or email info@eyetoad.com and we will cancel it for you.');}).then(function(){b.disabled=false;});
     });
   }
 })();

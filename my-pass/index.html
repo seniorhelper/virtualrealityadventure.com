@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com; connect-src 'self' https://vra-pass.pages.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com https://accounts.google.com/gsi/client; connect-src 'self' https://accounts.google.com/gsi/ https://vra-pass.pages.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com https://accounts.google.com/gsi/; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Pass | Virtual Reality Adventure</title>
-<meta name="description" content="Check your VR All-Access Pass or cancel it.">
+<meta name="description" content="See your VR pass, your games and your devices, or cancel.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://virtualrealityadventure.com/my-pass/">
 <meta name="theme-color" content="#070b1a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Virtual Reality Adventure">
 <meta property="og:title" content="My Pass | Virtual Reality Adventure">
-<meta property="og:description" content="Check your VR All-Access Pass or cancel it.">
+<meta property="og:description" content="See your VR pass, your games and your devices, or cancel.">
 <meta property="og:url" content="https://virtualrealityadventure.com/my-pass/">
 <meta property="og:image" content="https://virtualrealityadventure.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -36,19 +36,39 @@
   <nav class="nav" aria-label="Main"><a href="/games/">Games</a><a href="/mission/" class="hide-sm">Mission</a><a href="/blog/">Blog</a><a href="/hire/" class="hide-sm">Hire us</a><a href="/all-access-pass/">Pass</a></nav>
 </div></header>
 <nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">My pass</li></ol></nav>
-<main id="main" class="article passpage">
+<main id="main" class="article passpage" data-page="dash">
   <p class="eyebrow">All-Access Pass</p>
   <h1 id="mp-h">My pass</h1>
-  <div id="won" class="summary" hidden><p><b>You're in. Thank you!</b> This is your pass code:</p><p id="code" style="font:700 clamp(1.5rem,7vw,2.4rem) var(--head);letter-spacing:.06em;margin:0 0 12px"></p><p><button class="btn btn-play" type="button" id="copy">Copy code</button></p><p>Save it now: take a screenshot or write it down. Anyone who has it can use your pass, so keep it private.</p></div>
+  <div id="won" class="summary" hidden><p><b>You're in. Thank you!</b> This is your pass code:</p><p id="code" style="font:700 clamp(1.5rem,7vw,2.4rem) var(--head);letter-spacing:.06em;margin:0 0 12px"></p><p><button class="btn btn-play" type="button" id="copy">Copy code</button></p><p>Save it now: take a screenshot or write it down. Keep it private.</p><p id="asked" hidden><b>The device that asked is unlocked.</b> They can go back to their game.</p></div>
   <p id="state" class="summary" role="status" aria-live="polite" hidden></p>
-  <form id="look" class="form wl" novalidate>
-    <div><label for="pc">Your pass code</label><input id="pc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="ABCD-EFGH-JKMN"></div>
-    <div><button class="btn btn-play" type="submit">Check my pass</button></div>
-  </form>
-  <div id="cancelbox" hidden><p>Cancelling stops the next payment. You keep playing until the time you paid for runs out.</p><button class="btn btn-ghost" type="button" id="cancel">Cancel my pass</button></div>
-  <p>Lost your code, or something looks wrong? Email <a href="mailto:info@eyetoad.com?subject=VR%20pass%20help">info@eyetoad.com</a> from the address you paid with. See the <a href="/pass-terms/">pass terms</a>.</p>
+  <section id="in" class="wl" aria-labelledby="in-h">
+    <h2 id="in-h" style="margin-top:0">Open your pass</h2>
+    <div id="signin" hidden><div id="gbtn" style="min-height:44px"></div><p class="note">For grown-ups 18 and over. We only get your email address, so you can find your pass again.</p></div>
+    <form id="look" class="form" novalidate>
+      <div><label for="pc">Your pass code</label><input id="pc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="ABCD-EFGH-JKMN"></div>
+      <div><button class="btn btn-play" type="submit">Open my pass</button></div>
+    </form>
+  </section>
+  <section id="dash" hidden>
+    <p id="who" class="note"></p>
+    <div id="save" class="wl" hidden><h2 style="margin-top:0">Never lose your code</h2><p>Save this pass to your Google account. Next time, sign in with one tap.</p><div id="gbtn2" style="min-height:44px"></div></div>
+    <h2 id="dev-h">Your devices</h2>
+    <p>Up to 5 devices can use this pass. Link a device once and it works for every game in the pass.</p>
+    <ul id="devs"></ul>
+    <p><button class="btn btn-play" type="button" id="here">Add this device</button></p>
+    <form id="askf" class="form wl" novalidate>
+      <div><label for="ac">A child or another device asked to play? Type its 6-letter code</label><input id="ac" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="8" placeholder="ABC-234"></div>
+      <div><button class="btn btn-play" type="submit">Unlock that device</button></div>
+    </form>
+    <h2>Your games</h2>
+    <p class="before-only">Every game is open to everyone until midnight Mountain Time on December 31, 2026. You don't need to unlock anything yet.</p>
+    <ul><li><a href="/play/">Virtual Reality Adventure</a></li><li><a href="https://www.seatbreak.com/">SeatBreak</a></li><li><a href="https://www.attackoftheaivr.com/">Attack of the AI</a></li><li><a href="https://anotherdimensionvr.com/">Another Dimension</a></li><li><a href="https://playlapplanet.com/">Lap Planet</a></li><li><a href="https://www.couchcape.com/">CouchCape</a></li><li><a href="https://thevrgalaxy.com/">The VR Galaxy</a></li><li><a href="https://vrflyingsimulator.com/">VR Flying Simulator</a></li><li><a href="https://www.mylifevr.com/">MyLifeVR</a></li><li><a href="https://www.lookinsidevr.com/">LookInsideVR</a></li><li><a href="https://www.buildrobotvr.com/">BuildRobotVR</a></li><li><a href="https://www.vrstemlearn.com/">VR STEM Learn</a></li></ul>
+    <div id="cancelbox" hidden><h2>Cancel</h2><p>Cancelling stops the next payment. You keep playing until the time you paid for runs out.</p><button class="btn btn-ghost" type="button" id="cancel">Cancel my pass</button></div>
+    <p><button class="btn btn-ghost" type="button" id="out">Close my pass on this device</button></p>
+  </section>
+  <p>Lost your code, or something looks wrong? Email <a href="mailto:info@eyetoad.com?subject=VR%20pass%20help">info@eyetoad.com</a> from the address you paid with. No pass yet? <a href="/all-access-pass/">See the plans</a>.</p>
 </main>
-<script src="/assets/pass.js" defer></script>
+<script src="/assets/family.js" defer></script>
 <footer class="foot"><div class="wrap">
   <div class="cols">
     <div><h2>Play free</h2><ul>

@@ -1,6 +1,6 @@
 # Virtual Reality Adventure
 
-> The gateway to madwackd.ai studio's browser VR games (VR gaming division, founded by Zach Wennstedt). Twelve games in the All-Access Pass. All are free until midnight Mountain Time on December 31, 2026. Founder pass price until then: $39 once for all of 2027, or $4.99 a month. Regular 2027 price: $79 a year or $9.99 a month. No install: play in the Meta Quest Browser, on a computer or phone.
+> The gateway to madwackd.ai studio's browser VR games (VR gaming division, founded by Zach Wennstedt). One All-Access Pass covers the games listed here. All are free until midnight Mountain Time on December 31, 2026. Founder pass price until then: $39 once for all of 2027, or $4.99 a month. Regular 2027 price: $79 a year or $9.99 a month. No install: play in a VR headset's web browser, on a computer or phone.
 
 ## Games
 - [Free VR Games You Can Play in Your Browser](https://virtualrealityadventure.com/games/): Free VR games you can play in your browser: seated escape rooms, hands-free worlds, a space cockpit and more. Filter by seated, hands-free, Quest or phone and PC.
@@ -15,10 +15,11 @@
 - [CouchCape](https://www.couchcape.com/): Be the hero from your couch. Seven original heroes, a floating sky city, and only your hands, eyes and voice.
 - [The VR Galaxy](https://thevrgalaxy.com/): Explore 15 alien worlds, fly a jetpack, ride a space roller coaster and turn jammed aliens into friends.
 - [VR Flying Simulator](https://vrflyingsimulator.com/): Take off in a trainer, an airliner or a fighter-style jet. Pick your weather, fly a lesson or land the challenge.
-- [MyLifeVR](https://www.mylifevr.com/): Step into ten other lives, from firefighter to surgeon to home builder: the work day and the life around it.
+- [MyLifeVR](https://www.mylifevr.com/): Step into other lives: a firefighter, a rock musician, a deep-sea pilot and more. You get the work day and the life around it.
 - [LookInsideVR](https://www.lookinsidevr.com/): Nine seated rides inside a human body, a volcano, an ant colony, a hurricane and more.
 - [BuildRobotVR](https://www.buildrobotvr.com/): Build real robots in a VR lab, starting with a soda can that shakes and working up to androids.
 - [VR STEM Learn](https://www.vrstemlearn.com/): Run real experiments, teach a robot, and redo famous discoveries with your own hands.
+- [Educational Game Websites](https://www.educationalgamewebsites.com/): 31 original learning games on one page. 25 play on any screen and 6 are VR. From January 1, 2027 the 25 flat games and the first levels of each VR game stay free, and the pass opens the rest of the VR levels. Free beta until December 31, 2026.
 
 ## More from the studio (not part of the pass)
 - [I Can Dream It](https://www.icandreamit.com/): Type or say a wish and AI builds a 3D game you can step inside. Has its own free starter credits.

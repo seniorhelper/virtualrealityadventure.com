@@ -10,7 +10,7 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
   function say(el,msg,bad){el.className='form-status'+(bad?' err':'');el.textContent=msg;}
   function day(ms){return new Date(ms).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'America/Denver'});}
   function track(n,p){try{gtag('event',n,p||{});}catch(_){}}
-  var WHY={'human check':'The "are you human" check did not finish. Please wait for it, then try again.','too fast':'Please wait a few seconds and try again.','limit':'Too many tries today. Please email info@eyetoad.com.','closed':'Checkout is closed right now. Please try again soon.'};
+  var WHY={'human check':'The "are you human" check did not finish. Please wait for it, then try again.','too fast':'Please wait a few seconds and try again.','price changed':'The price changed at midnight on December 31. Please reload this page to see the current plans.','limit':'Too many tries today. Please email info@eyetoad.com.','closed':'Checkout is closed right now. Please try again soon.'};
   function why(j){return WHY[j.error]||'Sorry, that did not go through. Please try again, or email info@eyetoad.com.';}
 
   /* bot check boxes */
@@ -28,8 +28,10 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
   if(buy){
     var TERMS={
       year:['Founder Year: $39.00 today','You pay $39.00 once. It covers you through December 31, 2027 and does not renew.'],
-      month:['Founder Monthly: $4.99 today','You pay $4.99 today, which covers you through January 31, 2027. Then $4.99 is charged automatically every month from February 1, 2027 until you cancel. Cancel online any time on the My Pass page.']
-    }, plan='', st=buy.querySelector('.form-status'), go=buy.querySelector('button[type="submit"]');
+      month:['Founder Monthly: $4.99 today','You pay $4.99 today, which covers you through January 31, 2027. Then $4.99 is charged automatically every month from February 1, 2027 until you cancel. Cancel online any time on the My Pass page.'],
+      year27:['12-Month Pass: $79.00 today','You pay $79.00 once. It covers you for 12 months from the day you pay and does not renew.'],
+      month27:['Monthly Pass: $9.99 today','You pay $9.99 today. Then $9.99 is charged automatically every month until you cancel. Cancel online any time on the My Pass page.']
+    }, COST={year:39,month:4.99,year27:79,month27:9.99}, plan='', st=buy.querySelector('.form-status'), go=buy.querySelector('button[type="submit"]');
     var buttons=[].slice.call(d.querySelectorAll('[data-plan]'));
     var closed=function(){
       buy.hidden=true; buttons.forEach(function(b){b.disabled=true;b.textContent='Opening soon';});
@@ -48,7 +50,7 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
       if(!$('agree').checked){say(st,'Please check the box to agree first.',true);$('agree').focus();return;}
       go.disabled=true; say(st,'Opening the secure payment page...');
       post('checkout',{plan:plan,agree:true,ts:token('ts-buy'),_t:Date.now()-t0,_honey:buy.elements._honey.value}).then(function(j){
-        if(j._ok&&/^https:\/\/checkout\.stripe\.com\//.test(j.url||'')){track('begin_checkout',{currency:'USD',value:plan==='year'?39:4.99});location.href=j.url;return;}
+        if(j._ok&&/^https:\/\/checkout\.stripe\.com\//.test(j.url||'')){track('begin_checkout',{currency:'USD',value:COST[plan]});location.href=j.url;return;}
         say(st,why(j),true); go.disabled=false; again('ts-buy');
       }).catch(function(){say(st,why({}),true);go.disabled=false;again('ts-buy');});
     });
@@ -78,8 +80,8 @@ if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.path
     var tell=function(m){state.hidden=false;state.textContent=m;};
     var show=function(code,j){
       cur=code; $('pc').value=code;
-      tell(!j.active?'This pass is not active.':j.plan==='year'?'Your Founder Year is active through December 31, 2027. It does not renew.':j.renews?'Your Founder Monthly pass is active. It renews at $4.99 on '+day(j.until)+'.':'Your pass is cancelled. You will not be charged again, and you can keep playing until '+day(j.until)+'.');
-      box.hidden=!(j.active&&j.plan==='month'&&j.renews);
+      tell(!j.active?'This pass is not active.':j.plan==='year'?'Your Founder Year is active through December 31, 2027. It does not renew.':j.plan==='year27'?'Your 12-Month Pass is active through '+day(j.until)+'. It does not renew.':j.renews?(j.plan==='month27'?'Your Monthly Pass is active. It renews at $9.99 on ':'Your Founder Monthly pass is active. It renews at $4.99 on ')+day(j.until)+'.':'Your pass is cancelled. You will not be charged again, and you can keep playing until '+day(j.until)+'.');
+      box.hidden=!(j.active&&j.renews);
     };
     var sid=new URLSearchParams(location.search).get('session_id');
     if(sid){

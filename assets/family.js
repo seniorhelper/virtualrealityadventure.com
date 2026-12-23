@@ -93,7 +93,7 @@ if(window.top!==window.self){document.documentElement.textContent='';throw new E
 
   /* ---- the player's own page: no names, no analytics ---- */
   if(page==='unlock'){
-    var BACK={seatbreak:'https://www.seatbreak.com/'}, game=new URLSearchParams(location.search).get('game')||'', t0=Date.now(), timer;
+    var BACK={seatbreak:'https://www.seatbreak.com/',couchcape:'https://www.couchcape.com/',attackoftheai:'https://www.attackoftheaivr.com/',anotherdimension:'https://anotherdimensionvr.com/',vrgalaxy:'https://thevrgalaxy.com/',vrflying:'https://vrflyingsimulator.com/',lookinsidevr:'https://www.lookinsidevr.com/play/?w=body',lapplanet:'https://playlapplanet.com/',mylifevr:'https://www.mylifevr.com/play/',buildrobotvr:'https://www.buildrobotvr.com/lab/',vrstemlearn:'https://www.vrstemlearn.com/labs/bet-against-physics/',vradventure:'https://virtualrealityadventure.com/play/'}, game=new URLSearchParams(location.search).get('game')||'', t0=Date.now(), timer;
     if(!Object.prototype.hasOwnProperty.call(BACK,game))game=''; if(game){$('back').href=BACK[game];$('back').textContent='Back to the free demo';}
     var show=function(x){$('pick').hidden=x!=='pick';$('wait').hidden=x!=='wait';};
     var waitFor=function(a){show('wait');$('ask').textContent=dash6(a);tell('');clearTimeout(timer);timer=setTimeout(check,Date.now()-t0<9e5?4000:20000);};

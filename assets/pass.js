@@ -1,3 +1,4 @@
+if(window.top!==window.self&&/^\/(all-access-pass|my-pass)\//.test(location.pathname)){document.documentElement.textContent='';throw new Error('This page cannot be shown inside another site.');}
 /* virtualrealityadventure.com: pass plans, checkout hand-off, early-access list, My Pass. No secrets here. */
 (function(){
   'use strict';

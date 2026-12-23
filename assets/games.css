@@ -95,3 +95,4 @@
 .after-only{display:none}
 .beta-over .before-only{display:none!important}
 .beta-over .after-only{display:revert}
+.form[hidden]{display:none}
